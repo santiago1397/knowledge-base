@@ -1,0 +1,530 @@
+{
+  "course": "service-manager-academy",
+  "code": "0ffd9829",
+  "title": "Pillar 3 | Module 2: Daily Scorecard",
+  "duration": "5m38s",
+  "source_url": "https://www.skool.com/servicemanageracademy/classroom/151bb9f0?md=0ffd98296172420390e345e17cf50bdf",
+  "video_url": "https://stream.video.skool.com/p01ASSkG7PkNSdkYgTj4nlXtkKp8zVA8YLGoFyI60001KI.m3u8",
+  "video_file": "0ffd9829_pillar-3-module-2-daily-scorecard [20f893d3].mp4",
+  "content_md": "# Pillar 3 | Module 2: Daily Scorecard\n\n- Code: 0ffd9829\n- Source: https://www.skool.com/servicemanageracademy/classroom/151bb9f0?md=0ffd98296172420390e345e17cf50bdf\n- Resources:\n  - Daily Score Card (attached file: Service Dept. Daily Score Card Master Copy.xlsx)\n\n## Description\n\n_(no description)_\n",
+  "transcript": [
+    {
+      "start": 12.46,
+      "end": 14.56,
+      "text": "Welcome back to the next module."
+    },
+    {
+      "start": 14.78,
+      "end": 19.18,
+      "text": "So in the module before, we established the five KPIs you need to own"
+    },
+    {
+      "start": 19.18,
+      "end": 22.32,
+      "text": "and the three ways most managers are getting it wrong."
+    },
+    {
+      "start": 22.68,
+      "end": 27.0,
+      "text": "Wrong timing, too many numbers, and they don't use the information to coach."
+    },
+    {
+      "start": 27.48,
+      "end": 32.0,
+      "text": "Now we're going to give you the single tool that fixes all three of those at once."
+    },
+    {
+      "start": 32.7,
+      "end": 34.3,
+      "text": "This is the daily scorecard."
+    },
+    {
+      "start": 34.46,
+      "end": 39.16,
+      "text": "And I want to be upfront about how I see this tool because I think it's often misunderstood."
+    },
+    {
+      "start": 40.0,
+      "end": 42.22,
+      "text": "Most people call it a tracking tool."
+    },
+    {
+      "start": 42.46,
+      "end": 43.94,
+      "text": "That's selling it short."
+    },
+    {
+      "start": 44.46,
+      "end": 47.76,
+      "text": "The daily scorecard is three things simultaneously."
+    },
+    {
+      "start": 48.44,
+      "end": 49.36,
+      "text": "It's a coaching tool."
+    },
+    {
+      "start": 49.8,
+      "end": 55.02,
+      "text": "It gives you specific data you need to have better, more targeted conversation with your techs."
+    },
+    {
+      "start": 55.16,
+      "end": 56.46,
+      "text": "It's an accountability tool."
+    },
+    {
+      "start": 56.9,
+      "end": 63.1,
+      "text": "It makes expectations visible and removes the ambiguity that lets underperformance slide."
+    },
+    {
+      "start": 63.66,
+      "end": 65.2,
+      "text": "And it's a leadership tool."
+    },
+    {
+      "start": 65.78,
+      "end": 70.38,
+      "text": "The fact that you're reviewing it every single day signals to your team"
+    },
+    {
+      "start": 70.38,
+      "end": 72.44,
+      "text": "and your ownership that you are doing the right thing."
+    },
+    {
+      "start": 72.44,
+      "end": 74.38,
+      "text": "You are someone who's on top of that department."
+    },
+    {
+      "start": 74.7,
+      "end": 77.74,
+      "text": "So pull up the daily scorecard from your resources right now."
+    },
+    {
+      "start": 78.34,
+      "end": 81.06,
+      "text": "I want you to have it in front of you while we walk through this together."
+    },
+    {
+      "start": 81.46,
+      "end": 83.98,
+      "text": "Here's what managing numbers looks like without the scorecard."
+    },
+    {
+      "start": 84.86,
+      "end": 87.5,
+      "text": "The manager has a general feeling on how things are going."
+    },
+    {
+      "start": 88.26,
+      "end": 90.46,
+      "text": "He knows roughly who his top performance are."
+    },
+    {
+      "start": 91.14,
+      "end": 95.46,
+      "text": "He reacts when something is obviously wrong but misses the slow drift."
+    },
+    {
+      "start": 95.84,
+      "end": 99.12,
+      "text": "The techs whose average ticket have been declining for the last three weeks"
+    },
+    {
+      "start": 99.12,
+      "end": 102.42,
+      "text": "but nobody's noticed because nobody's watching it."
+    },
+    {
+      "start": 102.42,
+      "end": 105.6,
+      "text": "By the time it shows up on the monthly report,"
+    },
+    {
+      "start": 105.86,
+      "end": 108.66,
+      "text": "three weeks of revenue have already been left on the table."
+    },
+    {
+      "start": 109.5,
+      "end": 113.26,
+      "text": "Now, here's what it looks like with the scorecard built into your daily routine."
+    },
+    {
+      "start": 113.84,
+      "end": 117.62,
+      "text": "Every morning, five minutes during your prep block, you open it up."
+    },
+    {
+      "start": 118.3,
+      "end": 122.48,
+      "text": "You see exactly where each tech landed yesterday on the numbers that matter."
+    },
+    {
+      "start": 123.4,
+      "end": 126.34,
+      "text": "You see a trend forming before it even becomes a problem."
+    },
+    {
+      "start": 127.1,
+      "end": 130.04,
+      "text": "You see who had a great day and deserves a shout out in the huddle."
+    },
+    {
+      "start": 130.6,
+      "end": 132.4,
+      "text": "You see who struggled and needs a change."
+    },
+    {
+      "start": 132.42,
+      "end": 133.42,
+      "text": "You see who had a great day and deserves a shout out in the huddle."
+    },
+    {
+      "start": 133.42,
+      "end": 134.36,
+      "text": "You see who had a great day and deserves a shout out in the huddle."
+    },
+    {
+      "start": 134.36,
+      "end": 138.58,
+      "text": "In five minutes, you know the health of your entire department."
+    },
+    {
+      "start": 139.4,
+      "end": 143.82,
+      "text": "And that knowledge changes every conversation you have for the rest of the day"
+    },
+    {
+      "start": 143.82,
+      "end": 147.6,
+      "text": "with your techs, your dispatchers, and with your owners."
+    },
+    {
+      "start": 147.98,
+      "end": 149.0,
+      "text": "That's not just tracking."
+    },
+    {
+      "start": 149.24,
+      "end": 151.04,
+      "text": "That's leading with information."
+    },
+    {
+      "start": 151.34,
+      "end": 154.66,
+      "text": "So let me walk you through exactly how to use it as a coaching,"
+    },
+    {
+      "start": 154.88,
+      "end": 157.44,
+      "text": "accountability, and leadership tool step by step."
+    },
+    {
+      "start": 157.94,
+      "end": 161.22,
+      "text": "Step one is going to be fill it out daily without exceptions."
+    },
+    {
+      "start": 161.24,
+      "end": 161.84,
+      "text": "Step two is going to be fill it out daily without exceptions."
+    },
+    {
+      "start": 161.84,
+      "end": 162.4,
+      "text": "Step three is going to be fill it out daily without exceptions."
+    },
+    {
+      "start": 162.42,
+      "end": 164.64,
+      "text": "The scorecard only works if it's current."
+    },
+    {
+      "start": 165.24,
+      "end": 168.66,
+      "text": "Make it part of your morning prep block that you built back in Pillar 2."
+    },
+    {
+      "start": 168.82,
+      "end": 171.56,
+      "text": "Before anyone else arrives, the scorecard gets updated."
+    },
+    {
+      "start": 172.04,
+      "end": 173.84,
+      "text": "Five minutes, non-negotiable."
+    },
+    {
+      "start": 174.34,
+      "end": 177.36,
+      "text": "This is the habit that makes everything else possible."
+    },
+    {
+      "start": 178.56,
+      "end": 182.16,
+      "text": "Step two, look for trends, not just today's snapshot."
+    },
+    {
+      "start": 183.04,
+      "end": 184.44,
+      "text": "One bad day doesn't mean much."
+    },
+    {
+      "start": 185.06,
+      "end": 188.74,
+      "text": "Three days trending in the wrong direction means something needs your attention."
+    },
+    {
+      "start": 188.74,
+      "end": 191.28,
+      "text": "When you're watching numbers daily,"
+    },
+    {
+      "start": 191.28,
+      "end": 194.36,
+      "text": "you catch the drift before it becomes a drop."
+    },
+    {
+      "start": 195.18,
+      "end": 198.76,
+      "text": "That's the difference between proactive and reactive leadership."
+    },
+    {
+      "start": 199.26,
+      "end": 201.8,
+      "text": "And we talked about that in depth in Pillar 2."
+    },
+    {
+      "start": 202.92,
+      "end": 207.66,
+      "text": "Step three, use this to set your coaching priorities for the day."
+    },
+    {
+      "start": 208.32,
+      "end": 212.04,
+      "text": "After you review the scorecard, you should have a clear answer to the question."
+    },
+    {
+      "start": 212.6,
+      "end": 215.04,
+      "text": "Who needs my attention today and why?"
+    },
+    {
+      "start": 215.3,
+      "end": 217.8,
+      "text": "Maybe one tech's close rate dropped two days in a row."
+    },
+    {
+      "start": 218.06,
+      "end": 221.14,
+      "text": "Maybe someone had a breakout day yesterday and deserves recognition."
+    },
+    {
+      "start": 221.28,
+      "end": 225.22,
+      "text": "The scorecard tells you where to point your energy so you're not guessing."
+    },
+    {
+      "start": 225.22,
+      "end": 228.96,
+      "text": "Step four, reference it in your huddle."
+    },
+    {
+      "start": 228.96,
+      "end": 232.88,
+      "text": "You don't need to share every number publicly every morning,"
+    },
+    {
+      "start": 232.88,
+      "end": 236.5,
+      "text": "but what you see in the scorecard should shape what you say."
+    },
+    {
+      "start": 236.5,
+      "end": 239.34,
+      "text": "Hey team, yesterday our average ticket was a little bit low."
+    },
+    {
+      "start": 239.34,
+      "end": 240.96,
+      "text": "We want to just keep an eye on that."
+    },
+    {
+      "start": 240.96,
+      "end": 244.08,
+      "text": "Let's make sure we're thorough on every system inspection today,"
+    },
+    {
+      "start": 244.08,
+      "end": 245.78,
+      "text": "or whatever the version is."
+    },
+    {
+      "start": 245.78,
+      "end": 249.96,
+      "text": "That's a scorecard functioning as a leadership signal, not just a report."
+    },
+    {
+      "start": 249.96,
+      "end": 251.22,
+      "text": "And step four, use it to set your coaching priorities."
+    },
+    {
+      "start": 251.22,
+      "end": 256.0,
+      "text": "Step five, close the loop with it at the end of every day."
+    },
+    {
+      "start": 256.0,
+      "end": 257.78,
+      "text": "Where did you end up today?"
+    },
+    {
+      "start": 257.78,
+      "end": 260.0,
+      "text": "What do you need to follow up on tomorrow?"
+    },
+    {
+      "start": 260.0,
+      "end": 264.66,
+      "text": "The scorecard connects your morning prep to your end of the day review and makes your"
+    },
+    {
+      "start": 264.66,
+      "end": 269.08,
+      "text": "whole day a continuous informed loop."
+    },
+    {
+      "start": 269.08,
+      "end": 270.96,
+      "text": "So let's wrap up this module."
+    },
+    {
+      "start": 270.96,
+      "end": 274.0,
+      "text": "The daily scorecard isn't just a tracking tool."
+    },
+    {
+      "start": 274.0,
+      "end": 279.48,
+      "text": "It's your coaching tool, your accountability tool, and your leadership tool all in one."
+    },
+    {
+      "start": 279.48,
+      "end": 280.9,
+      "text": "Fill this out every morning."
+    },
+    {
+      "start": 280.9,
+      "end": 282.58,
+      "text": "Look for trends."
+    },
+    {
+      "start": 282.58,
+      "end": 285.34,
+      "text": "Use it to set your daily coaching priorities."
+    },
+    {
+      "start": 285.34,
+      "end": 287.02,
+      "text": "Reference it in your huddle."
+    },
+    {
+      "start": 287.02,
+      "end": 290.78,
+      "text": "And close the loop at the end of every single day."
+    },
+    {
+      "start": 290.78,
+      "end": 293.58,
+      "text": "So here's your action step for this module."
+    },
+    {
+      "start": 293.58,
+      "end": 296.66,
+      "text": "Start using your daily scorecard tomorrow morning."
+    },
+    {
+      "start": 296.66,
+      "end": 298.32,
+      "text": "Don't wait till you feel ready."
+    },
+    {
+      "start": 298.32,
+      "end": 299.4,
+      "text": "Just start."
+    },
+    {
+      "start": 299.4,
+      "end": 302.0,
+      "text": "Fill it out with whatever information you have."
+    },
+    {
+      "start": 302.0,
+      "end": 304.74,
+      "text": "The habit matters more than the perfect data right now."
+    },
+    {
+      "start": 304.74,
+      "end": 308.9,
+      "text": "In the next module, we're going to go deeper, not just on how to track the numbers, but"
+    },
+    {
+      "start": 308.9,
+      "end": 310.22,
+      "text": "how to actually read them."
+    },
+    {
+      "start": 310.22,
+      "end": 310.72,
+      "text": "Okay."
+    },
+    {
+      "start": 310.9,
+      "end": 315.66,
+      "text": "The scorecard shows you what happened and the next module teaches you what that means"
+    },
+    {
+      "start": 315.66,
+      "end": 318.42,
+      "text": "and more importantly, what to do about it."
+    },
+    {
+      "start": 318.42,
+      "end": 321.84,
+      "text": "So get this work, start doing it today."
+    },
+    {
+      "start": 321.84,
+      "end": 323.5,
+      "text": "So we'll see you on the next module."
+    }
+  ],
+  "transcript_text": "Welcome back to the next module. So in the module before, we established the five KPIs you need to own and the three ways most managers are getting it wrong. Wrong timing, too many numbers, and they don't use the information to coach. Now we're going to give you the single tool that fixes all three of those at once. This is the daily scorecard. And I want to be upfront about how I see this tool because I think it's often misunderstood. Most people call it a tracking tool. That's selling it short. The daily scorecard is three things simultaneously. It's a coaching tool. It gives you specific data you need to have better, more targeted conversation with your techs. It's an accountability tool. It makes expectations visible and removes the ambiguity that lets underperformance slide. And it's a leadership tool. The fact that you're reviewing it every single day signals to your team and your ownership that you are doing the right thing. You are someone who's on top of that department. So pull up the daily scorecard from your resources right now. I want you to have it in front of you while we walk through this together. Here's what managing numbers looks like without the scorecard. The manager has a general feeling on how things are going. He knows roughly who his top performance are. He reacts when something is obviously wrong but misses the slow drift. The techs whose average ticket have been declining for the last three weeks but nobody's noticed because nobody's watching it. By the time it shows up on the monthly report, three weeks of revenue have already been left on the table. Now, here's what it looks like with the scorecard built into your daily routine. Every morning, five minutes during your prep block, you open it up. You see exactly where each tech landed yesterday on the numbers that matter. You see a trend forming before it even becomes a problem. You see who had a great day and deserves a shout out in the huddle. You see who struggled and needs a change. You see who had a great day and deserves a shout out in the huddle. You see who had a great day and deserves a shout out in the huddle. In five minutes, you know the health of your entire department. And that knowledge changes every conversation you have for the rest of the day with your techs, your dispatchers, and with your owners. That's not just tracking. That's leading with information. So let me walk you through exactly how to use it as a coaching, accountability, and leadership tool step by step. Step one is going to be fill it out daily without exceptions. Step two is going to be fill it out daily without exceptions. Step three is going to be fill it out daily without exceptions. The scorecard only works if it's current. Make it part of your morning prep block that you built back in Pillar 2. Before anyone else arrives, the scorecard gets updated. Five minutes, non-negotiable. This is the habit that makes everything else possible. Step two, look for trends, not just today's snapshot. One bad day doesn't mean much. Three days trending in the wrong direction means something needs your attention. When you're watching numbers daily, you catch the drift before it becomes a drop. That's the difference between proactive and reactive leadership. And we talked about that in depth in Pillar 2. Step three, use this to set your coaching priorities for the day. After you review the scorecard, you should have a clear answer to the question. Who needs my attention today and why? Maybe one tech's close rate dropped two days in a row. Maybe someone had a breakout day yesterday and deserves recognition. The scorecard tells you where to point your energy so you're not guessing. Step four, reference it in your huddle. You don't need to share every number publicly every morning, but what you see in the scorecard should shape what you say. Hey team, yesterday our average ticket was a little bit low. We want to just keep an eye on that. Let's make sure we're thorough on every system inspection today, or whatever the version is. That's a scorecard functioning as a leadership signal, not just a report. And step four, use it to set your coaching priorities. Step five, close the loop with it at the end of every day. Where did you end up today? What do you need to follow up on tomorrow? The scorecard connects your morning prep to your end of the day review and makes your whole day a continuous informed loop. So let's wrap up this module. The daily scorecard isn't just a tracking tool. It's your coaching tool, your accountability tool, and your leadership tool all in one. Fill this out every morning. Look for trends. Use it to set your daily coaching priorities. Reference it in your huddle. And close the loop at the end of every single day. So here's your action step for this module. Start using your daily scorecard tomorrow morning. Don't wait till you feel ready. Just start. Fill it out with whatever information you have. The habit matters more than the perfect data right now. In the next module, we're going to go deeper, not just on how to track the numbers, but how to actually read them. Okay. The scorecard shows you what happened and the next module teaches you what that means and more importantly, what to do about it. So get this work, start doing it today. So we'll see you on the next module.",
+  "summary": "The daily scorecard is a tool that serves as a coaching, accountability, and leadership tool, helping managers track and improve performance by reviewing key metrics daily and setting coaching priorities. It ensures that managers stay proactive rather than reactive by identifying trends early.",
+  "key_points": [
+    "coaching tool",
+    "accountability tool",
+    "leadership tool",
+    "daily review",
+    "trend identification",
+    "coaching priorities",
+    "huddle reference"
+  ],
+  "tags": [
+    "daily",
+    "scorecard",
+    "performance",
+    "management",
+    "metrics",
+    "trends",
+    "coaching",
+    "accountability",
+    "leadership",
+    "proactive"
+  ]
+}

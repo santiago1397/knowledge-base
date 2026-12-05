@@ -1,0 +1,812 @@
+{
+  "course": "service-manager-academy",
+  "code": "e3ec2523",
+  "title": "PILLAR 3 | Intro: NUMBERS (KPIs)",
+  "duration": "10m25s",
+  "source_url": "https://www.skool.com/servicemanageracademy/classroom/151bb9f0?md=e3ec252359304d6b9cc06626d8dfdd68",
+  "video_url": "https://stream.video.skool.com/ygH1PqQz8m00aY202kbCTcxqnOeGj00r9nQOjdBwhtWlHQ.m3u8",
+  "video_file": "e3ec2523_pillar-3-intro-numbers-kpis [d099aade].mp4",
+  "content_md": "# PILLAR 3 | Intro: NUMBERS (KPIs)\n\n- Code: e3ec2523\n- Source: https://www.skool.com/servicemanageracademy/classroom/151bb9f0?md=e3ec252359304d6b9cc06626d8dfdd68\n\n## Description\n\n## ***The Scoreboard That Drives the Business***\n\n> 📎 Resource included — scroll to the bottom for your Pillar 3 KPI Toolkit (Daily Scorecard, KPI Diagnostic Guide, Accountability Conversation Framework, Incentive Planning Worksheet, Leadership Reporting Template).\n\nHow do you actually know whether your department is winning?\n\nNot how you feel about it. Not how busy you've been. Not how loud the day was. *How do you actually know?*\n\nFor most service managers, the answer is: they find out at the end of the month when somebody sends them a report. By then, the month is over. The decisions were already made. The damage was already done.\n\nThat's not leading. That's reading history.\n\nThat's exactly what Pillar 3 is built to fix.\n\n## **What Pillar 3 Is About**\n\nPillar 1 was knowing who you are and what you own. Pillar 2 was structuring your day to lead with intention. Pillar 3 is about knowing whether any of it is actually working.\n\nThere's a scoreboard in this business. It doesn't care how hard you're working or how good your intentions are. It just shows the numbers. And in this pillar, you're going to learn how to own that scoreboard — every single day.\n\nWe're going to fix the three biggest mistakes most managers make with their numbers: looking too late, tracking too many, and never using them to coach.\n\n## **What's in This Pillar**\n\n> •\tModule 3.1 — The 5 KPIs Every Service Manager Must Own\n> •\tModule 3.2 — Daily Scorecard\n> •\tModule 3.3 — Reading & Reacting to Your Numbers\n> •\tModule 3.4 — Holding Techs Accountable to KPIs\n> •\tModule 3.5 — Setting Goals & Incentive Structures\n> •\tModule 3.6 — Weekly & Monthly Reporting to Leadership\n\n## **Where You'll Be at the End**\n\nBy the time you finish Pillar 3, you'll be a completely different operator than the one who waits for the monthly report. You'll own five specific KPIs cold. You'll run the Daily Scorecard as your nerve center. You'll diagnose problems instead of just naming them. You'll coach with data instead of opinion. You'll build incentives that motivate your team. And you'll walk into leadership meetings owning the room — not on your heels.\n\nThe numbers will stop being a source of stress. They'll start being your most powerful leadership tool.\n\n## ***Why This Pillar Matters — Read This Carefully***\n\nNumbers are how you turn opinion into truth.\n\nWithout the scorecard, every coaching conversation becomes \"I think you're not doing as well as you could.\" With the scorecard, it becomes \"Your average ticket is $623; the team average is $850; let's talk about what's happening on your calls.\"\n\nOne is a feeling. The other is leadership.\n\nThis pillar is what makes Pillar 4's coaching conversations actually land. It's what makes Pillar 5's culture work measurable. And it's what makes you respected in front of your owner. Don't skip a single module.\n\n## **Your Pillar 3 Action Plan**\n\n•\t*Find your current baseline for all five KPIs (Module 3.1)*\n\n*•\tStart using the Daily Scorecard tomorrow morning (Module 3.2)*\n\n*•\tDiagnose the one number furthest from target (Module 3.3)*\n\n*•\tHave one data-driven accountability conversation this week (Module 3.4)*\n\n*•\tRoll out one new incentive (Module 3.5)*\n\n*•\tPrepare your next leadership meeting using the 5-part framework (Module 3.6)*\n\n> ## Stuck? Don't Go It Alone.\n> If the numbers feel overwhelming — or if you're realizing you don't have clean data to work with — don't sit on it. This is one of the most common areas where managers get stuck. Bring your scorecard, your CRM situation, or your reporting questions to Open Office Hours. Schedule's in the Membership section. We'll help you get unstuck.\n\n## **Let's Get Into the Numbers**\n\nHit play on Module 3.1 when you're ready. We're starting with the five numbers that should be on your radar every single day — and why owning these five matters more than tracking 20.\n",
+  "transcript": [
+    {
+      "start": 12.34,
+      "end": 16.28,
+      "text": "Welcome to Pillar 3, Numbers and KPIs."
+    },
+    {
+      "start": 16.54,
+      "end": 22.78,
+      "text": "So, before we jump into Pillar 3, let's do a quick look over what all we've accomplished so far in this training."
+    },
+    {
+      "start": 23.34,
+      "end": 25.62,
+      "text": "So, in Pillar 1, you defined the role."
+    },
+    {
+      "start": 26.04,
+      "end": 31.86,
+      "text": "You got clear on what a service manager actually owns and the kind of leader you're committing to be."
+    },
+    {
+      "start": 32.38,
+      "end": 38.02,
+      "text": "In Pillar 2, you built the systems, the daily structure, the huddle, the board,"
+    },
+    {
+      "start": 38.02,
+      "end": 41.88,
+      "text": "the time blocks that turned intention into action."
+    },
+    {
+      "start": 42.6,
+      "end": 45.06,
+      "text": "You've got identity and you've got structure."
+    },
+    {
+      "start": 45.6,
+      "end": 50.24,
+      "text": "Now, we're adding the third piece, the one that tells you whether any of this is actually working."
+    },
+    {
+      "start": 50.7,
+      "end": 52.52,
+      "text": "Because here's the truth about business."
+    },
+    {
+      "start": 52.82,
+      "end": 56.98,
+      "text": "There is a scoreboard, and that scoreboard doesn't care how early you show up."
+    },
+    {
+      "start": 57.3,
+      "end": 60.94,
+      "text": "It doesn't care how many fires you put out or how hard you worked."
+    },
+    {
+      "start": 61.3,
+      "end": 68.18,
+      "text": "It just shows the numbers, your revenue, your average ticket, your board field rate, your close rate,"
+    },
+    {
+      "start": 68.48,
+      "end": 71.72,
+      "text": "your callbacks, or whatever KPIs you're tracking."
+    },
+    {
+      "start": 71.72,
+      "end": 76.72,
+      "text": "And those numbers are telling you a story about your department every single day."
+    },
+    {
+      "start": 77.22,
+      "end": 81.62,
+      "text": "And in this Pillar, you're going to learn how to read that story and then use it to lead."
+    },
+    {
+      "start": 81.82,
+      "end": 85.82,
+      "text": "This is the Pillar that separates the service managers who are just doing the job"
+    },
+    {
+      "start": 86.12,
+      "end": 88.72,
+      "text": "from the ones who are actually running the department."
+    },
+    {
+      "start": 89.02,
+      "end": 92.92,
+      "text": "Before we go any further, I want to make sure we're speaking the same language."
+    },
+    {
+      "start": 93.22,
+      "end": 96.92,
+      "text": "Because I hear the term KPI thrown around constantly in this industry."
+    },
+    {
+      "start": 97.22,
+      "end": 101.42,
+      "text": "And when I ask people what it actually means, a lot of them can't tell me."
+    },
+    {
+      "start": 101.72,
+      "end": 103.72,
+      "text": "So let's fix that right now."
+    },
+    {
+      "start": 104.22,
+      "end": 107.22,
+      "text": "KPI stands for Key Performance Indicator."
+    },
+    {
+      "start": 107.72,
+      "end": 110.22,
+      "text": "And the important word there is key."
+    },
+    {
+      "start": 110.72,
+      "end": 113.22,
+      "text": "Not every number is a KPI."
+    },
+    {
+      "start": 113.72,
+      "end": 120.22,
+      "text": "A KPI is one of a handful of numbers that actually tell you whether your department is winning or losing."
+    },
+    {
+      "start": 120.72,
+      "end": 122.22,
+      "text": "Everything else is just data."
+    },
+    {
+      "start": 122.72,
+      "end": 125.22,
+      "text": "KPIs are the vital signs of your department."
+    },
+    {
+      "start": 125.72,
+      "end": 130.22,
+      "text": "If one of them is off, something in your operation needs your attention."
+    },
+    {
+      "start": 130.72,
+      "end": 131.22,
+      "text": "Now,"
+    },
+    {
+      "start": 131.22,
+      "end": 134.72,
+      "text": "I want to give you one more foundational concept before we move on."
+    },
+    {
+      "start": 135.22,
+      "end": 140.22,
+      "text": "Because this is the one that's going to drive most of your daily decisions as a service manager."
+    },
+    {
+      "start": 141.22,
+      "end": 142.22,
+      "text": "And that's gross profit."
+    },
+    {
+      "start": 142.72,
+      "end": 146.72,
+      "text": "This is the number your owner cares about more than almost anything else."
+    },
+    {
+      "start": 147.22,
+      "end": 150.72,
+      "text": "And it's the one that's the most misunderstood number in this business."
+    },
+    {
+      "start": 151.22,
+      "end": 152.22,
+      "text": "Here's the simple version."
+    },
+    {
+      "start": 152.72,
+      "end": 159.72,
+      "text": "Gross profit is what's left over after you subtract the two biggest controllable costs from your revenue."
+    },
+    {
+      "start": 159.72,
+      "end": 163.22,
+      "text": "Those two costs, labor and material."
+    },
+    {
+      "start": 163.72,
+      "end": 164.22,
+      "text": "That's it."
+    },
+    {
+      "start": 164.72,
+      "end": 169.72,
+      "text": "Labor plus material equals your cost of goods sold."
+    },
+    {
+      "start": 170.22,
+      "end": 173.72,
+      "text": "Revenue minus that equals your gross profit."
+    },
+    {
+      "start": 174.22,
+      "end": 175.72,
+      "text": "Let's put some real numbers to it."
+    },
+    {
+      "start": 176.22,
+      "end": 179.22,
+      "text": "Say your department does $100,000 in revenue this month."
+    },
+    {
+      "start": 179.72,
+      "end": 185.22,
+      "text": "Your labor cost is $30,000 and your material cost is $25,000."
+    },
+    {
+      "start": 185.72,
+      "end": 188.22,
+      "text": "That means your cost of goods sold is $55,000."
+    },
+    {
+      "start": 188.22,
+      "end": 190.72,
+      "text": "Labor plus materials."
+    },
+    {
+      "start": 191.22,
+      "end": 198.22,
+      "text": "Take that $55,000 of your $100,000 in revenue and what you've got left is $45,000."
+    },
+    {
+      "start": 198.72,
+      "end": 202.22,
+      "text": "That $45,000 is your gross profit."
+    },
+    {
+      "start": 202.72,
+      "end": 207.22,
+      "text": "And as a percentage of revenue, that's a 45% gross profit margin."
+    },
+    {
+      "start": 208.22,
+      "end": 210.22,
+      "text": "Now, here's the part I want you to really sit with."
+    },
+    {
+      "start": 210.72,
+      "end": 217.22,
+      "text": "If you can find a way to shave just 5% off that combined labor and material cost"
+    },
+    {
+      "start": 217.22,
+      "end": 223.72,
+      "text": "through tighter scheduling, better pricing, fewer runs to the supply house, cleaner diagnostics,"
+    },
+    {
+      "start": 224.22,
+      "end": 226.72,
+      "text": "you don't just save $2,750."
+    },
+    {
+      "start": 227.22,
+      "end": 232.72,
+      "text": "You actually add that same $2,750 straight to the gross profit line."
+    },
+    {
+      "start": 233.22,
+      "end": 235.22,
+      "text": "Dollar for dollar."
+    },
+    {
+      "start": 235.72,
+      "end": 239.22,
+      "text": "Every dollar you save in labor or material is a dollar of profit."
+    },
+    {
+      "start": 239.72,
+      "end": 244.72,
+      "text": "That is how directly your daily decisions show up on the bottom line of the business."
+    },
+    {
+      "start": 245.22,
+      "end": 246.72,
+      "text": "And here's why I'm bringing this up in the intro of this podcast."
+    },
+    {
+      "start": 247.72,
+      "end": 252.72,
+      "text": "Labor and material are the two most controllable numbers you have on a daily basis."
+    },
+    {
+      "start": 253.22,
+      "end": 254.72,
+      "text": "You can't control the weather."
+    },
+    {
+      "start": 255.22,
+      "end": 256.72,
+      "text": "You can't control the economy."
+    },
+    {
+      "start": 257.22,
+      "end": 259.72,
+      "text": "You can't control what a competitor is charging across town."
+    },
+    {
+      "start": 260.22,
+      "end": 263.72,
+      "text": "But labor and material, you touch those every single day."
+    },
+    {
+      "start": 264.22,
+      "end": 267.72,
+      "text": "How efficiently your technicians are running their calls."
+    },
+    {
+      "start": 268.22,
+      "end": 269.72,
+      "text": "Whether jobs are priced correctly."
+    },
+    {
+      "start": 270.22,
+      "end": 274.72,
+      "text": "Whether the right parts are on the truck so that techs aren't burning time running to the supply house."
+    },
+    {
+      "start": 275.22,
+      "end": 276.72,
+      "text": "How much shop time is getting eaten."
+    },
+    {
+      "start": 277.22,
+      "end": 279.72,
+      "text": "How much money is getting written up on things that don't produce revenue."
+    },
+    {
+      "start": 280.22,
+      "end": 283.72,
+      "text": "And also ensuring technicians are clocking in and out when they're supposed to."
+    },
+    {
+      "start": 284.22,
+      "end": 287.72,
+      "text": "Every one of those is a labor or material decision."
+    },
+    {
+      "start": 288.22,
+      "end": 290.72,
+      "text": "And every one of them is a lever that you can pull."
+    },
+    {
+      "start": 291.22,
+      "end": 295.72,
+      "text": "That's why the KPIs we're about to learn matter so much."
+    },
+    {
+      "start": 296.22,
+      "end": 300.72,
+      "text": "Almost all of them trace back to the labor efficiency or material management."
+    },
+    {
+      "start": 301.22,
+      "end": 306.72,
+      "text": "When you learn to read these numbers, you're learning to see exactly where your gross profit margin is being made"
+    },
+    {
+      "start": 306.72,
+      "end": 309.22,
+      "text": "or lost every day."
+    },
+    {
+      "start": 309.72,
+      "end": 312.72,
+      "text": "Now, let me tell you what I see consistently in the industry."
+    },
+    {
+      "start": 313.22,
+      "end": 316.22,
+      "text": "Most service managers have a weird relationship with their numbers."
+    },
+    {
+      "start": 316.72,
+      "end": 320.72,
+      "text": "Or they feel like they're drowning in them because they're tracking 15 different metrics"
+    },
+    {
+      "start": 321.22,
+      "end": 323.72,
+      "text": "and still not sure which ones actually matter."
+    },
+    {
+      "start": 324.22,
+      "end": 326.72,
+      "text": "Both of those end up in the same place."
+    },
+    {
+      "start": 327.22,
+      "end": 329.22,
+      "text": "Numbers that don't drive any real decisions."
+    },
+    {
+      "start": 329.72,
+      "end": 332.22,
+      "text": "Numbers that don't drive any real decisions."
+    },
+    {
+      "start": 332.72,
+      "end": 335.22,
+      "text": "And there's a third problem that might be the biggest one of all."
+    },
+    {
+      "start": 335.22,
+      "end": 338.72,
+      "text": "Even when a service manager knows their numbers,"
+    },
+    {
+      "start": 339.22,
+      "end": 343.72,
+      "text": "they almost never use them to have real coaching conversations with their techs."
+    },
+    {
+      "start": 344.22,
+      "end": 346.72,
+      "text": "The numbers sit on a report at the end of the month."
+    },
+    {
+      "start": 347.22,
+      "end": 351.72,
+      "text": "A low average ticket gets mentioned in the middle of a huddle as a general reminder."
+    },
+    {
+      "start": 352.22,
+      "end": 353.72,
+      "text": "Nothing actually changes."
+    },
+    {
+      "start": 354.22,
+      "end": 356.72,
+      "text": "The next month looks like the last one."
+    },
+    {
+      "start": 357.22,
+      "end": 359.72,
+      "text": "That's not a numbers problem. That's a leadership problem."
+    },
+    {
+      "start": 360.22,
+      "end": 361.72,
+      "text": "And it's exactly what this pillar fixes."
+    },
+    {
+      "start": 362.22,
+      "end": 364.72,
+      "text": "Here's what the best service managers in this industry understand."
+    },
+    {
+      "start": 365.72,
+      "end": 368.72,
+      "text": "Your KPIs aren't just there to judge you."
+    },
+    {
+      "start": 369.22,
+      "end": 371.72,
+      "text": "They're your most powerful leadership tool."
+    },
+    {
+      "start": 372.22,
+      "end": 373.72,
+      "text": "They tell you where to coach."
+    },
+    {
+      "start": 374.22,
+      "end": 376.72,
+      "text": "They tell you who needs your attention today."
+    },
+    {
+      "start": 377.22,
+      "end": 381.72,
+      "text": "They tell you what to work on, what's drifting, and where the opportunities are."
+    },
+    {
+      "start": 382.22,
+      "end": 384.72,
+      "text": "When you know how to read them and use them,"
+    },
+    {
+      "start": 385.22,
+      "end": 387.72,
+      "text": "your numbers stop being something you react to at the end of the month,"
+    },
+    {
+      "start": 388.22,
+      "end": 392.72,
+      "text": "and they start being something you lead with every single day."
+    },
+    {
+      "start": 393.22,
+      "end": 394.72,
+      "text": "Here's the roadmap for the next six months."
+    },
+    {
+      "start": 395.72,
+      "end": 400.72,
+      "text": "We're going to start by looking at the top five KPIs every service manager has to own."
+    },
+    {
+      "start": 401.22,
+      "end": 403.72,
+      "text": "Not 10, not 15, five."
+    },
+    {
+      "start": 404.22,
+      "end": 410.72,
+      "text": "Revenue per tech, average ticket, board fill rate, close rate, and callbacks."
+    },
+    {
+      "start": 411.22,
+      "end": 414.72,
+      "text": "We're going to go deep on what each one of these means and why it matters."
+    },
+    {
+      "start": 415.22,
+      "end": 417.72,
+      "text": "From there, we introduce the daily scorecard,"
+    },
+    {
+      "start": 418.22,
+      "end": 423.72,
+      "text": "the single tool that makes tracking these numbers fast, simple, and consistent."
+    },
+    {
+      "start": 423.72,
+      "end": 425.22,
+      "text": "Five minutes a morning."
+    },
+    {
+      "start": 425.72,
+      "end": 430.22,
+      "text": "That's all it takes to know the health of your entire department before the day starts."
+    },
+    {
+      "start": 430.72,
+      "end": 434.22,
+      "text": "Then we teach you how to read your numbers, not just track them."
+    },
+    {
+      "start": 434.72,
+      "end": 439.22,
+      "text": "Because a number on a scorecard is just a number until you know what causes it."
+    },
+    {
+      "start": 439.72,
+      "end": 443.72,
+      "text": "We're going to turn your scorecard from a report into a diagnostic tool."
+    },
+    {
+      "start": 444.22,
+      "end": 447.72,
+      "text": "Once you can read them, we get into how to coach with them."
+    },
+    {
+      "start": 448.22,
+      "end": 453.22,
+      "text": "I'm going to give you a five-step framework for having KPI conversations with your techs"
+    },
+    {
+      "start": 453.22,
+      "end": 456.72,
+      "text": "that are specific and actually change behavior."
+    },
+    {
+      "start": 457.22,
+      "end": 459.72,
+      "text": "No more vague step-it-up talks."
+    },
+    {
+      "start": 460.22,
+      "end": 461.72,
+      "text": "Then we flip the energy."
+    },
+    {
+      "start": 462.22,
+      "end": 464.72,
+      "text": "From holding people accountable when the numbers are down"
+    },
+    {
+      "start": 465.22,
+      "end": 469.22,
+      "text": "to building incentive structures that make your team chase their numbers"
+    },
+    {
+      "start": 469.72,
+      "end": 472.72,
+      "text": "before you ever have to have that conversation."
+    },
+    {
+      "start": 473.22,
+      "end": 478.72,
+      "text": "Bonuses, spiffs, recognitions built the right way for your specific team."
+    },
+    {
+      "start": 479.22,
+      "end": 482.72,
+      "text": "And we close this pillar by teaching you how to report your numbers upward."
+    },
+    {
+      "start": 483.22,
+      "end": 486.22,
+      "text": "To your owners, your GM, whoever's above you."
+    },
+    {
+      "start": 486.72,
+      "end": 490.22,
+      "text": "How to walk into that meeting with confidence to own the room"
+    },
+    {
+      "start": 490.72,
+      "end": 495.22,
+      "text": "and come out with more trust and more autonomy than you walked in with."
+    },
+    {
+      "start": 495.72,
+      "end": 498.22,
+      "text": "Six modules. Everyone builds on the last."
+    },
+    {
+      "start": 498.72,
+      "end": 503.22,
+      "text": "By the time you finish this pillar, you'll have the full numbers operation system"
+    },
+    {
+      "start": 503.72,
+      "end": 505.22,
+      "text": "and you'll lead like it."
+    },
+    {
+      "start": 505.72,
+      "end": 508.22,
+      "text": "I want to paint you a picture of what this looks like on the other side."
+    },
+    {
+      "start": 508.72,
+      "end": 511.22,
+      "text": "It's Tuesday morning. You're walking in before your team"
+    },
+    {
+      "start": 511.22,
+      "end": 513.72,
+      "text": "just like we built in Pillar 2."
+    },
+    {
+      "start": 514.22,
+      "end": 517.72,
+      "text": "But now, during your prep block, you open your daily scorecard."
+    },
+    {
+      "start": 518.22,
+      "end": 521.72,
+      "text": "Five minutes. You see exactly where each tech landed yesterday."
+    },
+    {
+      "start": 522.22,
+      "end": 526.22,
+      "text": "You notice one of your techs has had an average ticket drop last two days in a row."
+    },
+    {
+      "start": 526.72,
+      "end": 529.72,
+      "text": "You don't panic. You don't make a general announcement."
+    },
+    {
+      "start": 530.22,
+      "end": 532.72,
+      "text": "You make a note to ride along with that tech the next day."
+    },
+    {
+      "start": 533.22,
+      "end": 536.22,
+      "text": "Another tech had a breakout day. You text him right now."
+    },
+    {
+      "start": 537.22,
+      "end": 540.22,
+      "text": "Saw your numbers from yesterday. That was outstanding work."
+    },
+    {
+      "start": 540.22,
+      "end": 546.72,
+      "text": "It's 7.15 in the morning and you've already coached, recognized, and set the priorities for the day."
+    },
+    {
+      "start": 547.22,
+      "end": 550.22,
+      "text": "You walk into your huddle knowing exactly what you're going to say."
+    },
+    {
+      "start": 550.72,
+      "end": 553.72,
+      "text": "Your team sees a manager who is at the top of their department"
+    },
+    {
+      "start": 554.22,
+      "end": 556.72,
+      "text": "and not someone scrambling to figure out what happened last week."
+    },
+    {
+      "start": 557.22,
+      "end": 560.22,
+      "text": "Later that month, your owner calls a review meeting."
+    },
+    {
+      "start": 560.72,
+      "end": 561.72,
+      "text": "You don't dread it."
+    },
+    {
+      "start": 562.22,
+      "end": 567.22,
+      "text": "You walk in with your five numbers, your context, your plan, and your ask."
+    },
+    {
+      "start": 567.72,
+      "end": 569.72,
+      "text": "You own the conversation."
+    },
+    {
+      "start": 570.22,
+      "end": 573.22,
+      "text": "You leave with more trust and respect than when you came in with."
+    },
+    {
+      "start": 573.72,
+      "end": 575.22,
+      "text": "That's not a fantasy."
+    },
+    {
+      "start": 575.72,
+      "end": 580.72,
+      "text": "That's what happens when you stop being afraid of your numbers and start leading from them."
+    },
+    {
+      "start": 581.22,
+      "end": 586.22,
+      "text": "The service managers who operate at this level don't just hit their targets more often."
+    },
+    {
+      "start": 586.72,
+      "end": 587.72,
+      "text": "They sleep better."
+    },
+    {
+      "start": 588.22,
+      "end": 591.22,
+      "text": "They stop carrying the anxiety of not knowing where they stand."
+    },
+    {
+      "start": 591.72,
+      "end": 598.22,
+      "text": "They walk into every conversation with their team, their owner, and their peers grounded in real information."
+    },
+    {
+      "start": 598.22,
+      "end": 602.72,
+      "text": "That's what numbers actually give you when you know how to use them."
+    },
+    {
+      "start": 603.22,
+      "end": 605.72,
+      "text": "Clarity, confidence, and control."
+    },
+    {
+      "start": 606.22,
+      "end": 608.72,
+      "text": "And that's what we're building in this pillar."
+    },
+    {
+      "start": 609.22,
+      "end": 610.72,
+      "text": "So let's jump in."
+    }
+  ],
+  "transcript_text": "Welcome to Pillar 3, Numbers and KPIs. So, before we jump into Pillar 3, let's do a quick look over what all we've accomplished so far in this training. So, in Pillar 1, you defined the role. You got clear on what a service manager actually owns and the kind of leader you're committing to be. In Pillar 2, you built the systems, the daily structure, the huddle, the board, the time blocks that turned intention into action. You've got identity and you've got structure. Now, we're adding the third piece, the one that tells you whether any of this is actually working. Because here's the truth about business. There is a scoreboard, and that scoreboard doesn't care how early you show up. It doesn't care how many fires you put out or how hard you worked. It just shows the numbers, your revenue, your average ticket, your board field rate, your close rate, your callbacks, or whatever KPIs you're tracking. And those numbers are telling you a story about your department every single day. And in this Pillar, you're going to learn how to read that story and then use it to lead. This is the Pillar that separates the service managers who are just doing the job from the ones who are actually running the department. Before we go any further, I want to make sure we're speaking the same language. Because I hear the term KPI thrown around constantly in this industry. And when I ask people what it actually means, a lot of them can't tell me. So let's fix that right now. KPI stands for Key Performance Indicator. And the important word there is key. Not every number is a KPI. A KPI is one of a handful of numbers that actually tell you whether your department is winning or losing. Everything else is just data. KPIs are the vital signs of your department. If one of them is off, something in your operation needs your attention. Now, I want to give you one more foundational concept before we move on. Because this is the one that's going to drive most of your daily decisions as a service manager. And that's gross profit. This is the number your owner cares about more than almost anything else. And it's the one that's the most misunderstood number in this business. Here's the simple version. Gross profit is what's left over after you subtract the two biggest controllable costs from your revenue. Those two costs, labor and material. That's it. Labor plus material equals your cost of goods sold. Revenue minus that equals your gross profit. Let's put some real numbers to it. Say your department does $100,000 in revenue this month. Your labor cost is $30,000 and your material cost is $25,000. That means your cost of goods sold is $55,000. Labor plus materials. Take that $55,000 of your $100,000 in revenue and what you've got left is $45,000. That $45,000 is your gross profit. And as a percentage of revenue, that's a 45% gross profit margin. Now, here's the part I want you to really sit with. If you can find a way to shave just 5% off that combined labor and material cost through tighter scheduling, better pricing, fewer runs to the supply house, cleaner diagnostics, you don't just save $2,750. You actually add that same $2,750 straight to the gross profit line. Dollar for dollar. Every dollar you save in labor or material is a dollar of profit. That is how directly your daily decisions show up on the bottom line of the business. And here's why I'm bringing this up in the intro of this podcast. Labor and material are the two most controllable numbers you have on a daily basis. You can't control the weather. You can't control the economy. You can't control what a competitor is charging across town. But labor and material, you touch those every single day. How efficiently your technicians are running their calls. Whether jobs are priced correctly. Whether the right parts are on the truck so that techs aren't burning time running to the supply house. How much shop time is getting eaten. How much money is getting written up on things that don't produce revenue. And also ensuring technicians are clocking in and out when they're supposed to. Every one of those is a labor or material decision. And every one of them is a lever that you can pull. That's why the KPIs we're about to learn matter so much. Almost all of them trace back to the labor efficiency or material management. When you learn to read these numbers, you're learning to see exactly where your gross profit margin is being made or lost every day. Now, let me tell you what I see consistently in the industry. Most service managers have a weird relationship with their numbers. Or they feel like they're drowning in them because they're tracking 15 different metrics and still not sure which ones actually matter. Both of those end up in the same place. Numbers that don't drive any real decisions. Numbers that don't drive any real decisions. And there's a third problem that might be the biggest one of all. Even when a service manager knows their numbers, they almost never use them to have real coaching conversations with their techs. The numbers sit on a report at the end of the month. A low average ticket gets mentioned in the middle of a huddle as a general reminder. Nothing actually changes. The next month looks like the last one. That's not a numbers problem. That's a leadership problem. And it's exactly what this pillar fixes. Here's what the best service managers in this industry understand. Your KPIs aren't just there to judge you. They're your most powerful leadership tool. They tell you where to coach. They tell you who needs your attention today. They tell you what to work on, what's drifting, and where the opportunities are. When you know how to read them and use them, your numbers stop being something you react to at the end of the month, and they start being something you lead with every single day. Here's the roadmap for the next six months. We're going to start by looking at the top five KPIs every service manager has to own. Not 10, not 15, five. Revenue per tech, average ticket, board fill rate, close rate, and callbacks. We're going to go deep on what each one of these means and why it matters. From there, we introduce the daily scorecard, the single tool that makes tracking these numbers fast, simple, and consistent. Five minutes a morning. That's all it takes to know the health of your entire department before the day starts. Then we teach you how to read your numbers, not just track them. Because a number on a scorecard is just a number until you know what causes it. We're going to turn your scorecard from a report into a diagnostic tool. Once you can read them, we get into how to coach with them. I'm going to give you a five-step framework for having KPI conversations with your techs that are specific and actually change behavior. No more vague step-it-up talks. Then we flip the energy. From holding people accountable when the numbers are down to building incentive structures that make your team chase their numbers before you ever have to have that conversation. Bonuses, spiffs, recognitions built the right way for your specific team. And we close this pillar by teaching you how to report your numbers upward. To your owners, your GM, whoever's above you. How to walk into that meeting with confidence to own the room and come out with more trust and more autonomy than you walked in with. Six modules. Everyone builds on the last. By the time you finish this pillar, you'll have the full numbers operation system and you'll lead like it. I want to paint you a picture of what this looks like on the other side. It's Tuesday morning. You're walking in before your team just like we built in Pillar 2. But now, during your prep block, you open your daily scorecard. Five minutes. You see exactly where each tech landed yesterday. You notice one of your techs has had an average ticket drop last two days in a row. You don't panic. You don't make a general announcement. You make a note to ride along with that tech the next day. Another tech had a breakout day. You text him right now. Saw your numbers from yesterday. That was outstanding work. It's 7.15 in the morning and you've already coached, recognized, and set the priorities for the day. You walk into your huddle knowing exactly what you're going to say. Your team sees a manager who is at the top of their department and not someone scrambling to figure out what happened last week. Later that month, your owner calls a review meeting. You don't dread it. You walk in with your five numbers, your context, your plan, and your ask. You own the conversation. You leave with more trust and respect than when you came in with. That's not a fantasy. That's what happens when you stop being afraid of your numbers and start leading from them. The service managers who operate at this level don't just hit their targets more often. They sleep better. They stop carrying the anxiety of not knowing where they stand. They walk into every conversation with their team, their owner, and their peers grounded in real information. That's what numbers actually give you when you know how to use them. Clarity, confidence, and control. And that's what we're building in this pillar. So let's jump in.",
+  "summary": "This lesson introduces the importance of Key Performance Indicators (KPIs) in service management, explaining how they help in understanding the performance of a department and leading with intention. It covers the basics of gross profit and the five essential KPIs every service manager should track.",
+  "key_points": [
+    "KPIs are essential for understanding department performance.",
+    "Gross profit is the key financial metric to focus on.",
+    "Five critical KPIs: revenue per tech, average ticket, board fill rate, close rate, and callbacks.",
+    "Daily scorecards help in tracking and diagnosing performance issues.",
+    "Using data to coach and motivate techs is crucial.",
+    "Building incentive structures based on KPIs improves team performance."
+  ],
+  "tags": [
+    "service management",
+    "kpis",
+    "numbers",
+    "gross profit",
+    "daily scorecard",
+    "coaching",
+    "incentives",
+    "leadership"
+  ]
+}

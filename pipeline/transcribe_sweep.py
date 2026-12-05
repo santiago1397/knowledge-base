@@ -3,11 +3,18 @@ model once, then loops until every downloaded video has a transcript. Survives
 the harness reaping background *shells* (a running Python child keeps going);
 picks up videos as the downloader finishes them.
 
-    uv run transcribe_sweep.py <workspace_source> <course_slug> [target_count]
+    uv run transcribe_sweep.py <workspace_source> <course_slug> [target_count] [downloads_dir]
+
+downloads_dir defaults to <workspace_source>/downloads.
+
+Env overrides (defaults = the laptop GPU setup):
+    WHISPER_MODEL=large-v3  WHISPER_DEVICE=cuda  WHISPER_THREADS=0 (auto)
+e.g. a CPU-only server: WHISPER_MODEL=large-v3-turbo WHISPER_DEVICE=cpu WHISPER_THREADS=3
 """
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 import time
@@ -44,15 +51,17 @@ def main() -> int:
     course = sys.argv[2]
     target = int(sys.argv[3]) if len(sys.argv) > 3 else 22
 
-    downloads = src / "downloads"
+    downloads = Path(sys.argv[4]) if len(sys.argv) > 4 else src / "downloads"
     out_dir = common.data_dir(course) / "transcripts"
     out_dir.mkdir(parents=True, exist_ok=True)
 
     # Don't collide with an orphaned transcribe still holding the 8 GB card.
     wait_for_free_gpu()
-    model = T.load_model("large-v3", "cuda", "auto")   # loaded ONCE, reused
+    model_name = os.environ.get("WHISPER_MODEL", "large-v3")
+    model = T.load_model(model_name, os.environ.get("WHISPER_DEVICE", "cuda"),
+                         "auto", int(os.environ.get("WHISPER_THREADS", "0")))  # loaded ONCE
 
-    for sweep in range(1, 120):
+    for sweep in range(1, 600):
         done = len(list(out_dir.glob("*.json")))
         manifest = common.load_manifest(src)
         rows = T.pending_rows(manifest, out_dir, downloads, None, False)
@@ -71,7 +80,7 @@ def main() -> int:
             t0 = time.time()
             print(f"  -> {row['code']} {row.get('title','')}", flush=True)
             try:
-                data = T.transcribe_one(model, row, downloads, course, "large-v3")
+                data = T.transcribe_one(model, row, downloads, course, model_name)
             except Exception as e:                       # noqa: BLE001
                 print(f"     ERROR: {e}", flush=True)
                 continue

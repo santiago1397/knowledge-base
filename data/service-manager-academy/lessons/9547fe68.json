@@ -1,0 +1,568 @@
+{
+  "course": "service-manager-academy",
+  "code": "9547fe68",
+  "title": "Pillar 3 | Module 1: 5 KPIs For Service Managers",
+  "duration": "6m43s",
+  "source_url": "https://www.skool.com/servicemanageracademy/classroom/151bb9f0?md=9547fe686671434c986590e848fb09be",
+  "video_url": "https://stream.video.skool.com/rF7Z3T4r9vAw1K3NkUpjBrPvn6cE6Y701800JhxSnq9Lk.m3u8",
+  "video_file": "9547fe68_pillar-3-module-1-5-kpis-for-service-managers [a42802bb].mp4",
+  "content_md": "# Pillar 3 | Module 1: 5 KPIs For Service Managers\n\n- Code: 9547fe68\n- Source: https://www.skool.com/servicemanageracademy/classroom/151bb9f0?md=9547fe686671434c986590e848fb09be\n\n## Description\n\n_(no description)_\n",
+  "transcript": [
+    {
+      "start": 12.78,
+      "end": 14.8,
+      "text": "Now, let me be honest with you about something."
+    },
+    {
+      "start": 15.14,
+      "end": 20.52,
+      "text": "In my experience working with service managers, the number problem isn't usually just one thing."
+    },
+    {
+      "start": 20.86,
+      "end": 24.96,
+      "text": "It's actually a combination of three things that compound on each other."
+    },
+    {
+      "start": 25.38,
+      "end": 26.66,
+      "text": "The first one is timing."
+    },
+    {
+      "start": 27.14,
+      "end": 30.3,
+      "text": "Most service managers only look at their numbers at the end of the month."
+    },
+    {
+      "start": 30.7,
+      "end": 32.68,
+      "text": "By that point, it's too late to fix anything."
+    },
+    {
+      "start": 32.98,
+      "end": 33.68,
+      "text": "The month's gone."
+    },
+    {
+      "start": 34.28,
+      "end": 35.84,
+      "text": "The second one is volume."
+    },
+    {
+      "start": 36.2,
+      "end": 39.92,
+      "text": "They're tracking too many numbers and don't actually know which ones move the needle."
+    },
+    {
+      "start": 39.92,
+      "end": 42.98,
+      "text": "So they have a lot of data with very little clarity."
+    },
+    {
+      "start": 43.58,
+      "end": 48.56,
+      "text": "And the third one, and this one costs the most, is that even when they have the numbers,"
+    },
+    {
+      "start": 48.7,
+      "end": 52.42,
+      "text": "they don't actually use them for coaching conversations with their techs."
+    },
+    {
+      "start": 52.56,
+      "end": 57.48,
+      "text": "The numbers stay on a report instead of driving the behavior that actually changes it."
+    },
+    {
+      "start": 58.16,
+      "end": 60.34,
+      "text": "In this pillar, we're going to fix all three of those."
+    },
+    {
+      "start": 60.82,
+      "end": 63.88,
+      "text": "You're going to know the right numbers, track them at the right time,"
+    },
+    {
+      "start": 64.14,
+      "end": 67.26,
+      "text": "and use them to lead your people every single day."
+    },
+    {
+      "start": 67.94,
+      "end": 69.16,
+      "text": "Let me give you a hypothetical."
+    },
+    {
+      "start": 69.16,
+      "end": 72.38,
+      "text": "Two service managers, same size operation."
+    },
+    {
+      "start": 73.0,
+      "end": 75.44,
+      "text": "Manager A gets a report at the end of the month."
+    },
+    {
+      "start": 76.02,
+      "end": 81.56,
+      "text": "He looks at it, sees where things landed, maybe has a conversation with the owner, and moves on."
+    },
+    {
+      "start": 82.3,
+      "end": 87.56,
+      "text": "He's tracking 10 different metrics, but couldn't tell you which two actually drive anything."
+    },
+    {
+      "start": 88.06,
+      "end": 92.74,
+      "text": "And even when a number is off, he mentions it as a huddle, as a general reminder."
+    },
+    {
+      "start": 92.74,
+      "end": 98.74,
+      "text": "Hey, let's bring up those average tickets, but never sits down with the individual techs,"
+    },
+    {
+      "start": 99.16,
+      "end": 101.58,
+      "text": "whose numbers are dragging down the average."
+    },
+    {
+      "start": 102.48,
+      "end": 105.8,
+      "text": "Nothing changes, month after month, the same gaps."
+    },
+    {
+      "start": 106.52,
+      "end": 110.48,
+      "text": "Because the numbers never actually got turned into a coaching conversation."
+    },
+    {
+      "start": 111.72,
+      "end": 115.28,
+      "text": "Manager B reviews five specific numbers every single morning."
+    },
+    {
+      "start": 115.56,
+      "end": 116.48,
+      "text": "Not 10, five."
+    },
+    {
+      "start": 117.22,
+      "end": 120.02,
+      "text": "She knows which one matters and ignores the rest."
+    },
+    {
+      "start": 120.86,
+      "end": 124.64,
+      "text": "When something is off, she doesn't make a general announcement."
+    },
+    {
+      "start": 124.92,
+      "end": 128.54,
+      "text": "She goes directly to the tech whose scorecard shows the problem,"
+    },
+    {
+      "start": 128.78,
+      "end": 129.14,
+      "text": "and she says,"
+    },
+    {
+      "start": 129.16,
+      "end": 134.08,
+      "text": "As she's specific about the coaching conversation, the number moves within a week."
+    },
+    {
+      "start": 134.88,
+      "end": 136.52,
+      "text": "Same data available to both of them."
+    },
+    {
+      "start": 136.9,
+      "end": 138.76,
+      "text": "Completely different results."
+    },
+    {
+      "start": 139.72,
+      "end": 145.8,
+      "text": "The difference is knowing the right numbers, watching them daily, and using them as a coaching tool."
+    },
+    {
+      "start": 147.3,
+      "end": 149.08,
+      "text": "That's what this whole pillar is about."
+    },
+    {
+      "start": 149.8,
+      "end": 155.08,
+      "text": "So let me walk you through the five KPIs every service manager needs to own cold."
+    },
+    {
+      "start": 155.82,
+      "end": 157.88,
+      "text": "Not just know, but own."
+    },
+    {
+      "start": 158.34,
+      "end": 159.02,
+      "text": "These are the ones that you need to know."
+    },
+    {
+      "start": 159.02,
+      "end": 159.66,
+      "text": "These are the ones that matter."
+    },
+    {
+      "start": 160.9,
+      "end": 162.74,
+      "text": "Everything else is noise."
+    },
+    {
+      "start": 163.32,
+      "end": 167.78,
+      "text": "Now, it's not to say that there's not other metrics out there that you do need to pay attention to."
+    },
+    {
+      "start": 168.12,
+      "end": 170.3,
+      "text": "But what happens when you have these dialed in,"
+    },
+    {
+      "start": 170.48,
+      "end": 173.64,
+      "text": "is you're able to dial in a little bit deeper and a little bit deeper."
+    },
+    {
+      "start": 173.84,
+      "end": 177.56,
+      "text": "So from a higher level, once you see these KPIs are off,"
+    },
+    {
+      "start": 177.92,
+      "end": 181.98,
+      "text": "this is your indicator that you need to start looking deeper and deeper in."
+    },
+    {
+      "start": 182.14,
+      "end": 184.24,
+      "text": "So I digress a little bit."
+    },
+    {
+      "start": 184.3,
+      "end": 187.48,
+      "text": "I want to stay on the top five, but I wanted to preface it with that a little bit of,"
+    },
+    {
+      "start": 187.48,
+      "end": 188.9,
+      "text": "you know, there are still,"
+    },
+    {
+      "start": 189.62,
+      "end": 192.94,
+      "text": "opportunity for numbers to dig into, but these are your high level ones."
+    },
+    {
+      "start": 193.34,
+      "end": 194.96,
+      "text": "Number one is revenue per tech."
+    },
+    {
+      "start": 195.66,
+      "end": 199.38,
+      "text": "This is the average revenue each of your technicians are generating."
+    },
+    {
+      "start": 200.04,
+      "end": 202.08,
+      "text": "It's your top line performance indicator."
+    },
+    {
+      "start": 202.92,
+      "end": 208.02,
+      "text": "And it's the first place you look when you want to understand the overall health of your department."
+    },
+    {
+      "start": 209.28,
+      "end": 210.72,
+      "text": "Number two is the average ticket."
+    },
+    {
+      "start": 211.52,
+      "end": 214.38,
+      "text": "This is the average dollar value of each job."
+    },
+    {
+      "start": 215.4,
+      "end": 218.48,
+      "text": "If this number is low, your techs aren't presenting full options."
+    },
+    {
+      "start": 218.48,
+      "end": 218.98,
+      "text": "If this number is low, your techs aren't presenting full options."
+    },
+    {
+      "start": 219.62,
+      "end": 221.66,
+      "text": "They aren't going through a full inspection."
+    },
+    {
+      "start": 221.96,
+      "end": 225.36,
+      "text": "They aren't building enough trust with a customer to get the work approved."
+    },
+    {
+      "start": 225.92,
+      "end": 230.0,
+      "text": "Average ticket is almost always a coaching conversation waiting to happen."
+    },
+    {
+      "start": 230.6,
+      "end": 232.1,
+      "text": "Number three is board fill rate."
+    },
+    {
+      "start": 232.76,
+      "end": 238.64,
+      "text": "This is the percentage of what your available time slots are actually booked."
+    },
+    {
+      "start": 238.86,
+      "end": 243.12,
+      "text": "If this number is low, revenue can't happen no matter how skilled your techs are."
+    },
+    {
+      "start": 243.14,
+      "end": 244.62,
+      "text": "Full board is an opportunity."
+    },
+    {
+      "start": 244.7,
+      "end": 248.6,
+      "text": "An empty board is lost revenue you can't ever get back."
+    },
+    {
+      "start": 249.02,
+      "end": 251.12,
+      "text": "Number four is close rate."
+    },
+    {
+      "start": 251.86,
+      "end": 256.68,
+      "text": "Of the calls your techs go on, what percentage result in sold jobs?"
+    },
+    {
+      "start": 257.62,
+      "end": 261.92,
+      "text": "Low close rate means something is breaking down between the tech and the customer."
+    },
+    {
+      "start": 262.68,
+      "end": 265.38,
+      "text": "Trust, communication, or the presentation."
+    },
+    {
+      "start": 266.4,
+      "end": 269.64,
+      "text": "This number tells you exactly where the training gap lives."
+    },
+    {
+      "start": 270.8,
+      "end": 272.48,
+      "text": "And number five is callbacks."
+    },
+    {
+      "start": 273.14,
+      "end": 277.9,
+      "text": "How often are techs returning to jobs that should have been done right the first time?"
+    },
+    {
+      "start": 277.9,
+      "end": 282.5,
+      "text": "Callbacks cost you money twice and damage the customer relationship."
+    },
+    {
+      "start": 283.04,
+      "end": 286.22,
+      "text": "High callbacks are quality and accountability issues."
+    },
+    {
+      "start": 286.64,
+      "end": 289.68,
+      "text": "And they almost always trace back to rushing."
+    },
+    {
+      "start": 290.26,
+      "end": 291.1,
+      "text": "Those are your five."
+    },
+    {
+      "start": 291.8,
+      "end": 298.1,
+      "text": "Revenue per tech, average ticket, board fill rate, close rate, and callbacks."
+    },
+    {
+      "start": 298.82,
+      "end": 299.72,
+      "text": "Write them down."
+    },
+    {
+      "start": 300.34,
+      "end": 304.34,
+      "text": "These are the only numbers you need to live in every single day for now."
+    },
+    {
+      "start": 305.46,
+      "end": 307.46,
+      "text": "We're going to spend this entire pillar."
+    },
+    {
+      "start": 307.46,
+      "end": 311.32,
+      "text": "Learning how to track them, read them, and use them to lead."
+    },
+    {
+      "start": 311.68,
+      "end": 312.9,
+      "text": "So let's wrap up this module."
+    },
+    {
+      "start": 313.28,
+      "end": 319.62,
+      "text": "The five KPIs you own are revenue, average ticket, board fill rate, close rate, and callback."
+    },
+    {
+      "start": 320.04,
+      "end": 322.6,
+      "text": "You're not waiting for them on a monthly report."
+    },
+    {
+      "start": 322.82,
+      "end": 325.26,
+      "text": "You're watching them every single day."
+    },
+    {
+      "start": 325.6,
+      "end": 327.28,
+      "text": "You're not tracking 10 things."
+    },
+    {
+      "start": 327.4,
+      "end": 328.76,
+      "text": "You're owning five."
+    },
+    {
+      "start": 329.34,
+      "end": 331.14,
+      "text": "And you're not just reporting the numbers."
+    },
+    {
+      "start": 331.34,
+      "end": 335.68,
+      "text": "You're using them to have real conversations that change behavior."
+    },
+    {
+      "start": 336.74,
+      "end": 337.44,
+      "text": "So, you're not just reporting the numbers."
+    },
+    {
+      "start": 337.44,
+      "end": 337.46,
+      "text": "You're using them to have real conversations that change behavior."
+    },
+    {
+      "start": 337.58,
+      "end": 338.84,
+      "text": "Here's your action steps."
+    },
+    {
+      "start": 339.32,
+      "end": 345.14,
+      "text": "Find out how to get access and how you can get this information quickly every single day."
+    },
+    {
+      "start": 345.84,
+      "end": 351.28,
+      "text": "Then I want you to figure out where do these numbers stand right now for your department?"
+    },
+    {
+      "start": 351.98,
+      "end": 353.0,
+      "text": "Don't judge them yet."
+    },
+    {
+      "start": 353.36,
+      "end": 355.84,
+      "text": "Just find them, write them down."
+    },
+    {
+      "start": 356.22,
+      "end": 357.58,
+      "text": "That's our baseline."
+    },
+    {
+      "start": 358.44,
+      "end": 362.18,
+      "text": "Everything we build on from here starts with those numbers."
+    },
+    {
+      "start": 363.08,
+      "end": 367.36,
+      "text": "In the next module, we're going to introduce the tools to make tracking all"
+    },
+    {
+      "start": 367.36,
+      "end": 372.38,
+      "text": "five of these numbers fast, simple, and consistent every single day."
+    },
+    {
+      "start": 372.68,
+      "end": 374.04,
+      "text": "And it's the daily scorecard."
+    },
+    {
+      "start": 374.64,
+      "end": 378.22,
+      "text": "This is the central nervous system of your entire operation."
+    },
+    {
+      "start": 378.54,
+      "end": 381.34,
+      "text": "And I want you to see exactly how it works."
+    },
+    {
+      "start": 381.72,
+      "end": 385.8,
+      "text": "So, make sure to have the scorecard printed out before you jump on the next module."
+    },
+    {
+      "start": 385.94,
+      "end": 387.86,
+      "text": "But I will see you on the next module."
+    }
+  ],
+  "transcript_text": "Now, let me be honest with you about something. In my experience working with service managers, the number problem isn't usually just one thing. It's actually a combination of three things that compound on each other. The first one is timing. Most service managers only look at their numbers at the end of the month. By that point, it's too late to fix anything. The month's gone. The second one is volume. They're tracking too many numbers and don't actually know which ones move the needle. So they have a lot of data with very little clarity. And the third one, and this one costs the most, is that even when they have the numbers, they don't actually use them for coaching conversations with their techs. The numbers stay on a report instead of driving the behavior that actually changes it. In this pillar, we're going to fix all three of those. You're going to know the right numbers, track them at the right time, and use them to lead your people every single day. Let me give you a hypothetical. Two service managers, same size operation. Manager A gets a report at the end of the month. He looks at it, sees where things landed, maybe has a conversation with the owner, and moves on. He's tracking 10 different metrics, but couldn't tell you which two actually drive anything. And even when a number is off, he mentions it as a huddle, as a general reminder. Hey, let's bring up those average tickets, but never sits down with the individual techs, whose numbers are dragging down the average. Nothing changes, month after month, the same gaps. Because the numbers never actually got turned into a coaching conversation. Manager B reviews five specific numbers every single morning. Not 10, five. She knows which one matters and ignores the rest. When something is off, she doesn't make a general announcement. She goes directly to the tech whose scorecard shows the problem, and she says, As she's specific about the coaching conversation, the number moves within a week. Same data available to both of them. Completely different results. The difference is knowing the right numbers, watching them daily, and using them as a coaching tool. That's what this whole pillar is about. So let me walk you through the five KPIs every service manager needs to own cold. Not just know, but own. These are the ones that you need to know. These are the ones that matter. Everything else is noise. Now, it's not to say that there's not other metrics out there that you do need to pay attention to. But what happens when you have these dialed in, is you're able to dial in a little bit deeper and a little bit deeper. So from a higher level, once you see these KPIs are off, this is your indicator that you need to start looking deeper and deeper in. So I digress a little bit. I want to stay on the top five, but I wanted to preface it with that a little bit of, you know, there are still, opportunity for numbers to dig into, but these are your high level ones. Number one is revenue per tech. This is the average revenue each of your technicians are generating. It's your top line performance indicator. And it's the first place you look when you want to understand the overall health of your department. Number two is the average ticket. This is the average dollar value of each job. If this number is low, your techs aren't presenting full options. If this number is low, your techs aren't presenting full options. They aren't going through a full inspection. They aren't building enough trust with a customer to get the work approved. Average ticket is almost always a coaching conversation waiting to happen. Number three is board fill rate. This is the percentage of what your available time slots are actually booked. If this number is low, revenue can't happen no matter how skilled your techs are. Full board is an opportunity. An empty board is lost revenue you can't ever get back. Number four is close rate. Of the calls your techs go on, what percentage result in sold jobs? Low close rate means something is breaking down between the tech and the customer. Trust, communication, or the presentation. This number tells you exactly where the training gap lives. And number five is callbacks. How often are techs returning to jobs that should have been done right the first time? Callbacks cost you money twice and damage the customer relationship. High callbacks are quality and accountability issues. And they almost always trace back to rushing. Those are your five. Revenue per tech, average ticket, board fill rate, close rate, and callbacks. Write them down. These are the only numbers you need to live in every single day for now. We're going to spend this entire pillar. Learning how to track them, read them, and use them to lead. So let's wrap up this module. The five KPIs you own are revenue, average ticket, board fill rate, close rate, and callback. You're not waiting for them on a monthly report. You're watching them every single day. You're not tracking 10 things. You're owning five. And you're not just reporting the numbers. You're using them to have real conversations that change behavior. So, you're not just reporting the numbers. You're using them to have real conversations that change behavior. Here's your action steps. Find out how to get access and how you can get this information quickly every single day. Then I want you to figure out where do these numbers stand right now for your department? Don't judge them yet. Just find them, write them down. That's our baseline. Everything we build on from here starts with those numbers. In the next module, we're going to introduce the tools to make tracking all five of these numbers fast, simple, and consistent every single day. And it's the daily scorecard. This is the central nervous system of your entire operation. And I want you to see exactly how it works. So, make sure to have the scorecard printed out before you jump on the next module. But I will see you on the next module.",
+  "summary": "This lesson outlines the five key performance indicators (KPIs) that service managers should focus on daily: revenue per tech, average ticket, board fill rate, close rate, and callbacks. These metrics are essential for understanding the health of the service department and driving improvement through targeted coaching.",
+  "key_points": [
+    "Focus on five KPIs daily: revenue per tech, average ticket, board fill rate, close rate, and callbacks",
+    "Use KPIs to drive coaching and behavior change",
+    "Review KPIs every morning",
+    "Identify and address gaps in tech performance",
+    "Track KPIs for continuous improvement"
+  ],
+  "tags": [
+    "service management",
+    "kpis",
+    "performance indicators",
+    "coaching",
+    "daily tracking",
+    "revenue",
+    "ticket value",
+    "board fill",
+    "close rate",
+    "callbacks"
+  ]
+}

@@ -1,0 +1,513 @@
+[
+  {
+    "module_order": 1,
+    "module_title": "Welcome to Home Service Leadership",
+    "lessons": [
+      {
+        "code": "72ef2f93",
+        "title": "Welcome to Service Manager Academy™",
+        "lesson_order": 1
+      },
+      {
+        "code": "93747f59",
+        "title": "How to get the most out of this course",
+        "lesson_order": 2
+      }
+    ]
+  },
+  {
+    "module_order": 2,
+    "module_title": "Pillar #1 Define",
+    "lessons": [
+      {
+        "code": "24f282f9",
+        "title": "Pillar 1| Intro: Define",
+        "lesson_order": 1
+      },
+      {
+        "code": "a42130b1",
+        "title": "Pillar 1| Module 1: Clarifying the Role",
+        "lesson_order": 2
+      },
+      {
+        "code": "5df14c2e",
+        "title": "Pillar 1| Module 2: What is a Service Manager?",
+        "lesson_order": 3
+      },
+      {
+        "code": "24b7df52",
+        "title": "Pillar 1| Module 3: Team Member Commitment",
+        "lesson_order": 4
+      },
+      {
+        "code": "009e59f6",
+        "title": "Pillar 1| Module 4: Team Member Commitment",
+        "lesson_order": 5
+      },
+      {
+        "code": "2fa6f84a",
+        "title": "Pillar 1| Module 5: Service Manager Outcomes",
+        "lesson_order": 6
+      }
+    ]
+  },
+  {
+    "module_order": 3,
+    "module_title": "Pillar #2 Lead The Day",
+    "lessons": [
+      {
+        "code": "67f63021",
+        "title": "Pillar 2 | Intro: Lead the Day",
+        "lesson_order": 1
+      },
+      {
+        "code": "02ff4547",
+        "title": "Pillar 2 | Module 1: Leading the Day",
+        "lesson_order": 2
+      },
+      {
+        "code": "aeb2ec70",
+        "title": "Pillar 2 | Module 2: Proactive vs. Reactive",
+        "lesson_order": 3
+      },
+      {
+        "code": "68c5537f",
+        "title": "Pillar 2 | Module 3: Time Blocking",
+        "lesson_order": 4
+      },
+      {
+        "code": "fc7345f9",
+        "title": "Pillar 2 | Module 4: The Daily Huddle Blueprint",
+        "lesson_order": 5
+      },
+      {
+        "code": "80c83155",
+        "title": "Pillar 2 | Module 5: Board Management",
+        "lesson_order": 6
+      },
+      {
+        "code": "97a17a6c",
+        "title": "Pillar 2 | Module 6: End-of-Day Review",
+        "lesson_order": 7
+      },
+      {
+        "code": "3e0b300a",
+        "title": "Pillar 2 | Module 7: Your 90-Day Game Plan",
+        "lesson_order": 8
+      }
+    ]
+  },
+  {
+    "module_order": 4,
+    "module_title": "Pillar #3 The Numbers",
+    "lessons": [
+      {
+        "code": "e3ec2523",
+        "title": "PILLAR 3 | Intro: NUMBERS (KPIs)",
+        "lesson_order": 1
+      },
+      {
+        "code": "9547fe68",
+        "title": "Pillar 3 | Module 1: 5 KPIs For Service Managers",
+        "lesson_order": 2
+      },
+      {
+        "code": "0ffd9829",
+        "title": "Pillar 3 | Module 2: Daily Scorecard",
+        "lesson_order": 3
+      },
+      {
+        "code": "8b19d778",
+        "title": "Pillar 3 | Module 3: Reading Your Numbers",
+        "lesson_order": 4
+      },
+      {
+        "code": "f9626270",
+        "title": "Pillar 3 | Module 4: Holding Techs Accountable",
+        "lesson_order": 5
+      },
+      {
+        "code": "ab59121c",
+        "title": "Pillar 3 | Module 5: Setting Goals & Incentive",
+        "lesson_order": 6
+      },
+      {
+        "code": "cebd164e",
+        "title": "Pillar 3 | Module 6: Weekly & Monthly Reporting",
+        "lesson_order": 7
+      }
+    ]
+  },
+  {
+    "module_order": 5,
+    "module_title": "Pillar #4 Coach & Communicate",
+    "lessons": [
+      {
+        "code": "215725d5",
+        "title": "PILLAR 4 | Intro: COACH & COMMUNICATE",
+        "lesson_order": 1
+      },
+      {
+        "code": "b42159f7",
+        "title": "Pillar 4 | Module 1: Momentum Meetings",
+        "lesson_order": 2
+      },
+      {
+        "code": "6a27b094",
+        "title": "Pillar 4 | Module 2: Ride-Along Best Practices",
+        "lesson_order": 3
+      },
+      {
+        "code": "c78c4604",
+        "title": "Pillar 4 | Module 3: Delivering Feedback",
+        "lesson_order": 4
+      },
+      {
+        "code": "81e3bc32",
+        "title": "Pillar 4 | Module 4: Handling Hard Conversations",
+        "lesson_order": 5
+      }
+    ]
+  },
+  {
+    "module_order": 6,
+    "module_title": "Pillar #5 Win Culture",
+    "lessons": [
+      {
+        "code": "007de366",
+        "title": "Pillar 5 | Intro: Building a Winning Culture",
+        "lesson_order": 1
+      },
+      {
+        "code": "a045ade3",
+        "title": "Pillar 5 | Module 1: What Culture Actually Is",
+        "lesson_order": 2
+      },
+      {
+        "code": "ad3b204a",
+        "title": "Pillar 5 | Module 2: Recognition Rhythms That Work",
+        "lesson_order": 3
+      },
+      {
+        "code": "02798cb3",
+        "title": "Pillar 5 | Module 3: Toxic Behavior",
+        "lesson_order": 4
+      },
+      {
+        "code": "8ce394e6",
+        "title": "Pillar 5 | Module 4: Retention — Why Techs Leave",
+        "lesson_order": 5
+      },
+      {
+        "code": "367cf6e6",
+        "title": "Pillar 5 | Module 5: Momentum Meetings as a Habit",
+        "lesson_order": 6
+      },
+      {
+        "code": "f4e0209f",
+        "title": "Pillar 5 | Module 6: Tech Ride-Alongs as a Habit",
+        "lesson_order": 7
+      },
+      {
+        "code": "1bd79abe",
+        "title": "Pillar 5 | Module 7: Board Management",
+        "lesson_order": 8
+      },
+      {
+        "code": "183f333c",
+        "title": "Pillar 5 | Module 8: Dispatching for Profitability",
+        "lesson_order": 9
+      },
+      {
+        "code": "2bb1f31a",
+        "title": "Pillar 5 | Module 9: Accountability Without Fear",
+        "lesson_order": 10
+      },
+      {
+        "code": "e506071e",
+        "title": "Pillar 5 | Module 10: Wrap Up",
+        "lesson_order": 11
+      }
+    ]
+  },
+  {
+    "module_order": 7,
+    "module_title": "Resources",
+    "lessons": [
+      {
+        "code": "9874851b",
+        "title": "Course Resources",
+        "lesson_order": 1
+      }
+    ]
+  },
+  {
+    "module_order": 8,
+    "module_title": "Past Zoom Calls",
+    "lessons": [
+      {
+        "code": "2cedc962",
+        "title": "Open Office Hours- Dec. 1",
+        "lesson_order": 1
+      },
+      {
+        "code": "b31d8198",
+        "title": "Office Hours - Nov 17",
+        "lesson_order": 2
+      },
+      {
+        "code": "dc67db80",
+        "title": "Mastermind Replay- Nov. 12 (BIG ANNOUNCEMENT)",
+        "lesson_order": 3
+      },
+      {
+        "code": "e43d86bd",
+        "title": "Open Office Hours- Nov. 10",
+        "lesson_order": 4
+      },
+      {
+        "code": "677875af",
+        "title": "Mastermind Replay- Nov. 5",
+        "lesson_order": 5
+      },
+      {
+        "code": "31211bcb",
+        "title": "Open Office Hours- November 3",
+        "lesson_order": 6
+      },
+      {
+        "code": "3808b44b",
+        "title": "Mastermind Replay- Thursday, Oct. 29",
+        "lesson_order": 7
+      },
+      {
+        "code": "12ad489d",
+        "title": "Open Office Hours- October 27",
+        "lesson_order": 8
+      },
+      {
+        "code": "111654ab",
+        "title": "Mastermind Replay- Thursday, Oct. 22",
+        "lesson_order": 9
+      },
+      {
+        "code": "d90991ee",
+        "title": "Open Office Hours- October 20",
+        "lesson_order": 10
+      },
+      {
+        "code": "626f7f67",
+        "title": "Mastermind Replay- Thursday, Oct. 15",
+        "lesson_order": 11
+      },
+      {
+        "code": "d6e6251b",
+        "title": "Open Office Hours- October 13",
+        "lesson_order": 12
+      },
+      {
+        "code": "8fc15c87",
+        "title": "Mastermind Replay- Thursday, Oct. 8",
+        "lesson_order": 13
+      },
+      {
+        "code": "7df0668d",
+        "title": "Open Office Hours- October 6",
+        "lesson_order": 14
+      },
+      {
+        "code": "ce472393",
+        "title": "Mastermind Replay — Thursday, Oct 1: Q4",
+        "lesson_order": 15
+      },
+      {
+        "code": "e65be337",
+        "title": "Mastermind Replay — Thursday, Sept 24",
+        "lesson_order": 16
+      },
+      {
+        "code": "fb15ca90",
+        "title": "Mastermind Open Office Hours Call- September 17",
+        "lesson_order": 17
+      },
+      {
+        "code": "5615c59a",
+        "title": "Mastermind Open Office Hours Call- September 3",
+        "lesson_order": 18
+      },
+      {
+        "code": "82c0d603",
+        "title": "Mastermind/Open Office Hours Call- August 27",
+        "lesson_order": 19
+      },
+      {
+        "code": "c1c5fe9f",
+        "title": "Mastermind/Open Office Hours- August 20",
+        "lesson_order": 20
+      },
+      {
+        "code": "ac1507bc",
+        "title": "Live Coaching Call- August 13",
+        "lesson_order": 21
+      },
+      {
+        "code": "ebbbeabe",
+        "title": "Live Coaching Call- August 6",
+        "lesson_order": 22
+      },
+      {
+        "code": "1b6588d5",
+        "title": "Live Coaching Call- July 30",
+        "lesson_order": 23
+      },
+      {
+        "code": "4bea364d",
+        "title": "Live Coaching Call- July 23",
+        "lesson_order": 24
+      },
+      {
+        "code": "f86ba8ab",
+        "title": "Live Coaching Call- July 16",
+        "lesson_order": 25
+      },
+      {
+        "code": "8fefbd44",
+        "title": "Live Coaching Call- July 9",
+        "lesson_order": 26
+      },
+      {
+        "code": "5e6b82d4",
+        "title": "Live Coaching Call- July 02",
+        "lesson_order": 27
+      },
+      {
+        "code": "e4b2bd6a",
+        "title": "Open Office Hours- Live Call on September 29",
+        "lesson_order": 28
+      },
+      {
+        "code": "739a6a51",
+        "title": "SMA Open Office Hours Call- September 22",
+        "lesson_order": 29
+      },
+      {
+        "code": "17dd72b9",
+        "title": "SMA- Live call September 15, 2026",
+        "lesson_order": 30
+      },
+      {
+        "code": "490d7b3f",
+        "title": "SMA- Live Call September 1, 2026",
+        "lesson_order": 31
+      },
+      {
+        "code": "77693607",
+        "title": "SMA- Live Call on August 25, 2026",
+        "lesson_order": 32
+      },
+      {
+        "code": "bb47ead7",
+        "title": "SMA- Live Call on August 18, 2026",
+        "lesson_order": 33
+      }
+    ]
+  },
+  {
+    "module_order": 9,
+    "module_title": "Recruiting Open House",
+    "lessons": [
+      {
+        "code": "113dfcf7",
+        "title": "The Hiring Event System",
+        "lesson_order": 1
+      },
+      {
+        "code": "eeace081",
+        "title": "Step 1- Define",
+        "lesson_order": 2
+      },
+      {
+        "code": "35cd237a",
+        "title": "Step 2- Message",
+        "lesson_order": 3
+      },
+      {
+        "code": "386a5298",
+        "title": "Step 3- Hire System",
+        "lesson_order": 4
+      },
+      {
+        "code": "95e9db30",
+        "title": "Step 4- Open House (Part 1)",
+        "lesson_order": 5
+      },
+      {
+        "code": "fe560a4b",
+        "title": "Step 4- Open House (Part 2)",
+        "lesson_order": 6
+      },
+      {
+        "code": "0ea91416",
+        "title": "Step 5- Follow Up",
+        "lesson_order": 7
+      },
+      {
+        "code": "b7d64c14",
+        "title": "Step 6- Interview (Choose the Right Fit)",
+        "lesson_order": 8
+      }
+    ]
+  },
+  {
+    "module_order": 10,
+    "module_title": "SMART Goals",
+    "lessons": [
+      {
+        "code": "074cc634",
+        "title": "SMART Goals",
+        "lesson_order": 1
+      }
+    ]
+  },
+  {
+    "module_order": 11,
+    "module_title": "Emergency Response System",
+    "lessons": [
+      {
+        "code": "7d294ef2",
+        "title": "Emergency Response System",
+        "lesson_order": 1
+      },
+      {
+        "code": "371e55c7",
+        "title": "LESSON 1: What Being Unready Really Costs",
+        "lesson_order": 2
+      },
+      {
+        "code": "5aa0b954",
+        "title": "LESSON 2: Power, Internet, Phones: Never Go Dark",
+        "lesson_order": 3
+      },
+      {
+        "code": "bf2af7de",
+        "title": "LESSON 3: Lead Your People Through the Storm",
+        "lesson_order": 4
+      },
+      {
+        "code": "0a5481b7",
+        "title": "LESSON 4: The Marketing You Load Before the Storm",
+        "lesson_order": 5
+      },
+      {
+        "code": "33710ecb",
+        "title": "LESSON 5: Win the Work After the Storm",
+        "lesson_order": 6
+      },
+      {
+        "code": "b0124637",
+        "title": "LESSON 6: Lock In Your Plan",
+        "lesson_order": 7
+      }
+    ]
+  }
+]

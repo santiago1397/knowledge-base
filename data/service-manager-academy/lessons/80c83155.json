@@ -1,0 +1,901 @@
+{
+  "course": "service-manager-academy",
+  "code": "80c83155",
+  "title": "Pillar 2 | Module 5: Board Management",
+  "duration": "12m09s",
+  "source_url": "https://www.skool.com/servicemanageracademy/classroom/9a8b786c?md=80c83155fcb445efb34b9ed07d107419",
+  "video_url": "https://stream.video.skool.com/UcvGQGzCI4GFtu00Vtb6FVu5CCZFSJrrVvqGVOiKAfbw.m3u8",
+  "video_file": "80c83155_pillar-2-module-5-board-management [2db73b5b].mp4",
+  "content_md": "# Pillar 2 | Module 5: Board Management\n\n- Code: 80c83155\n- Source: https://www.skool.com/servicemanageracademy/classroom/9a8b786c?md=80c83155fcb445efb34b9ed07d107419\n\n## Description\n\n_(no description)_\n",
+  "transcript": [
+    {
+      "start": 12.34,
+      "end": 33.82,
+      "text": "Welcome back. You've got your time block built. Your huddle is running. Your team starts the day focused. Now I want to talk to you about what you're actually managing throughout the rest of the day. And that's your dispatch board. The dispatch board is the heartbeat of your department. It tells you in real time whether your operation is healthy or in trouble."
+    },
+    {
+      "start": 33.82,
+      "end": 55.46,
+      "text": "And here's the truth. Most service managers check the board, but they don't actively manage it. There's a big difference between those two things. They glance at it in the morning, glance at it again around lunchtime. I know you guys don't take lunch. And then they glance at it again one more time before they leave for the day."
+    },
+    {
+      "start": 55.84,
+      "end": 63.72,
+      "text": "Then they wonder why they're constantly putting out fires they didn't see coming. Today, I'm going to show you what active dispatch board management looks like."
+    },
+    {
+      "start": 64.44,
+      "end": 73.24,
+      "text": "Why board filled rate is one of the most important metrics you own and the one number you have to know before you ever start a conversation about why the board didn't fill."
+    },
+    {
+      "start": 73.56,
+      "end": 84.9,
+      "text": "Let me make sure we're on the same page about what board fill rate is, because I've talked to managers who track revenue and close rate, but have never actually calculated this number."
+    },
+    {
+      "start": 85.88,
+      "end": 91.82,
+      "text": "Board filled rate is simply the percentage of your available text capacity that is filled with book calls."
+    },
+    {
+      "start": 92.42,
+      "end": 93.8,
+      "text": "The math's pretty straightforward."
+    },
+    {
+      "start": 94.42,
+      "end": 98.62,
+      "text": "Booked calls divided by total capacity times 100."
+    },
+    {
+      "start": 99.38,
+      "end": 105.48,
+      "text": "So, for example, if you have five techs who can run four calls each, your capacity is 20 calls."
+    },
+    {
+      "start": 105.96,
+      "end": 110.54,
+      "text": "If you've got 16 calls booked, your board filled rate is 80%."
+    },
+    {
+      "start": 110.54,
+      "end": 114.94,
+      "text": "Now, here's why this number matters more than most managers realize."
+    },
+    {
+      "start": 115.34,
+      "end": 118.9,
+      "text": "It's a real-time pulse on the health of your entire operation."
+    },
+    {
+      "start": 119.28,
+      "end": 122.0,
+      "text": "A low fill rate means a revenue gap."
+    },
+    {
+      "start": 122.4,
+      "end": 123.14,
+      "text": "Idle techs."
+    },
+    {
+      "start": 123.14,
+      "end": 123.98,
+      "text": "Low morale."
+    },
+    {
+      "start": 124.5,
+      "end": 125.94,
+      "text": "And money sitting on the table."
+    },
+    {
+      "start": 127.0,
+      "end": 132.38,
+      "text": "A board filled rate over 90 or 100% sounds good, but it can come with its own problems."
+    },
+    {
+      "start": 133.04,
+      "end": 133.62,
+      "text": "Burnout."
+    },
+    {
+      "start": 133.96,
+      "end": 135.6,
+      "text": "Customer complaints from rushing calls."
+    },
+    {
+      "start": 136.04,
+      "end": 139.16,
+      "text": "For most companies, 80% is the sweet spot."
+    },
+    {
+      "start": 139.58,
+      "end": 143.22,
+      "text": "That keeps them productive, profitable, and sustainable."
+    },
+    {
+      "start": 144.64,
+      "end": 148.92,
+      "text": "Your job as a service manager is to make sure that board stays in the zone."
+    },
+    {
+      "start": 149.66,
+      "end": 151.3,
+      "text": "Not the dispatcher's job."
+    },
+    {
+      "start": 151.3,
+      "end": 152.9,
+      "text": "Not the CSR's job."
+    },
+    {
+      "start": 153.14,
+      "end": 154.14,
+      "text": "It's your job."
+    },
+    {
+      "start": 154.14,
+      "end": 155.46,
+      "text": "You own the outcome."
+    },
+    {
+      "start": 155.98,
+      "end": 161.6,
+      "text": "And when you know the board filled rate every single day, you stop being surprised by your numbers at the end of the month."
+    },
+    {
+      "start": 161.8,
+      "end": 165.62,
+      "text": "So, what does active dispatch board management actually look like in practice?"
+    },
+    {
+      "start": 165.8,
+      "end": 167.16,
+      "text": "It happens three times a day."
+    },
+    {
+      "start": 167.54,
+      "end": 168.1,
+      "text": "Every day."
+    },
+    {
+      "start": 168.44,
+      "end": 169.84,
+      "text": "I call it the three-touch rhythm."
+    },
+    {
+      "start": 170.68,
+      "end": 171.2,
+      "text": "Touch one."
+    },
+    {
+      "start": 172.06,
+      "end": 172.82,
+      "text": "The morning review."
+    },
+    {
+      "start": 173.4,
+      "end": 176.28,
+      "text": "This is the part of your morning prep block before the huddle."
+    },
+    {
+      "start": 176.94,
+      "end": 178.26,
+      "text": "What's today's fill rate?"
+    },
+    {
+      "start": 178.5,
+      "end": 179.66,
+      "text": "What's tomorrow's look like?"
+    },
+    {
+      "start": 179.96,
+      "end": 181.18,
+      "text": "What's the rest of the week?"
+    },
+    {
+      "start": 181.58,
+      "end": 183.12,
+      "text": "You're identifying soft days."
+    },
+    {
+      "start": 183.14,
+      "end": 191.82,
+      "text": "You're identifying early, so you can communicate that with your CSRs and DSRs, and it also gives everybody enough time to get it filled, so you're not scrambling at the end of the day."
+    },
+    {
+      "start": 192.18,
+      "end": 194.8,
+      "text": "The second touch point is the midday check."
+    },
+    {
+      "start": 195.38,
+      "end": 198.48,
+      "text": "Around 11 or 12 o'clock, you want to just check in."
+    },
+    {
+      "start": 198.88,
+      "end": 199.74,
+      "text": "How did the morning go?"
+    },
+    {
+      "start": 200.26,
+      "end": 201.92,
+      "text": "Did calls cancel or get pushed?"
+    },
+    {
+      "start": 202.38,
+      "end": 203.8,
+      "text": "Did anything new come in?"
+    },
+    {
+      "start": 204.34,
+      "end": 207.26,
+      "text": "This is your moment to course correct before the afternoon."
+    },
+    {
+      "start": 207.52,
+      "end": 213.12,
+      "text": "If today is looking thin, you start working with your dispatch team to solve that problem now."
+    },
+    {
+      "start": 213.38,
+      "end": 216.02,
+      "text": "Not at 3 o'clock when there's nothing left to do about it."
+    },
+    {
+      "start": 216.84,
+      "end": 217.36,
+      "text": "Touch three."
+    },
+    {
+      "start": 217.7,
+      "end": 218.8,
+      "text": "The end-of-the-day preview."
+    },
+    {
+      "start": 219.52,
+      "end": 222.26,
+      "text": "Before you close out, you're looking at tomorrow's board."
+    },
+    {
+      "start": 223.1,
+      "end": 224.08,
+      "text": "What does it look like?"
+    },
+    {
+      "start": 224.24,
+      "end": 225.0,
+      "text": "Are there gaps?"
+    },
+    {
+      "start": 225.44,
+      "end": 228.54,
+      "text": "Can they be filled tonight with pending callbacks or follow-up calls?"
+    },
+    {
+      "start": 229.04,
+      "end": 232.76,
+      "text": "The best service managers never let tomorrow's board be a surprise."
+    },
+    {
+      "start": 233.7,
+      "end": 234.6,
+      "text": "Three touches."
+    },
+    {
+      "start": 234.98,
+      "end": 236.1,
+      "text": "Five minutes each."
+    },
+    {
+      "start": 236.76,
+      "end": 238.98,
+      "text": "Total time invested, 15 minutes a day."
+    },
+    {
+      "start": 239.3,
+      "end": 242.98,
+      "text": "Total impact is the board stays full and the department stays..."
+    },
+    {
+      "start": 243.14,
+      "end": 244.14,
+      "text": "profitable."
+    },
+    {
+      "start": 244.8,
+      "end": 246.94,
+      "text": "That's what active management looks like."
+    },
+    {
+      "start": 247.9,
+      "end": 252.98,
+      "text": "Now, here's where I want you to slow down because this part, most service managers get wrong."
+    },
+    {
+      "start": 253.58,
+      "end": 256.58,
+      "text": "When the board isn't full, there's a right order to look in."
+    },
+    {
+      "start": 257.0,
+      "end": 261.2,
+      "text": "And the instinct almost every single time is to point at the marketing department."
+    },
+    {
+      "start": 261.96,
+      "end": 263.24,
+      "text": "The phone's not ringing enough."
+    },
+    {
+      "start": 263.26,
+      "end": 264.4,
+      "text": "We need more leads."
+    },
+    {
+      "start": 264.64,
+      "end": 266.12,
+      "text": "We need to spend more on ads."
+    },
+    {
+      "start": 266.18,
+      "end": 268.76,
+      "text": "And listen, marketing definitely matters."
+    },
+    {
+      "start": 268.8,
+      "end": 273.1,
+      "text": "If the phone genuinely isn't ringing, you can't book calls, but marketing"
+    },
+    {
+      "start": 273.18,
+      "end": 274.52,
+      "text": "isn't the first place to look."
+    },
+    {
+      "start": 275.72,
+      "end": 278.24,
+      "text": "The first place to look is your call booking rate."
+    },
+    {
+      "start": 279.02,
+      "end": 280.52,
+      "text": "Because here's what I see all the time."
+    },
+    {
+      "start": 281.02,
+      "end": 282.16,
+      "text": "The calls are coming in."
+    },
+    {
+      "start": 282.5,
+      "end": 283.52,
+      "text": "The leads are there."
+    },
+    {
+      "start": 283.6,
+      "end": 288.52,
+      "text": "The phone is ringing, but the CSRs aren't converting those calls into booked appointments."
+    },
+    {
+      "start": 289.1,
+      "end": 294.94,
+      "text": "And every call that comes in and doesn't get booked is a call that should have been on your board and isn't."
+    },
+    {
+      "start": 296.06,
+      "end": 301.32,
+      "text": "So before you ever bring a board problem to the leadership team, you need to know your call booking rate."
+    },
+    {
+      "start": 302.2,
+      "end": 302.8,
+      "text": "Let me explain exactly."
+    },
+    {
+      "start": 302.8,
+      "end": 304.84,
+      "text": "Exactly what this is and how to find it."
+    },
+    {
+      "start": 305.98,
+      "end": 309.16,
+      "text": "Call booking rate is the percentage of inbound customer calls."
+    },
+    {
+      "start": 309.52,
+      "end": 311.76,
+      "text": "They get booked into actual appointments."
+    },
+    {
+      "start": 312.4,
+      "end": 320.08,
+      "text": "Typically, it's going to be a blended average, meaning you're going to have new customers calling in for the first time and existing customers calling back for service."
+    },
+    {
+      "start": 320.26,
+      "end": 322.56,
+      "text": "And all that's going to be rolled into one number."
+    },
+    {
+      "start": 323.04,
+      "end": 326.44,
+      "text": "Most companies aim for around 80% on the blended average."
+    },
+    {
+      "start": 326.9,
+      "end": 327.88,
+      "text": "Some aim higher."
+    },
+    {
+      "start": 328.3,
+      "end": 331.14,
+      "text": "Some are set a little bit lower than they'd honestly like to admit."
+    },
+    {
+      "start": 331.48,
+      "end": 332.68,
+      "text": "But 80% is the number that's going to get booked."
+    },
+    {
+      "start": 332.68,
+      "end": 332.78,
+      "text": "80% is the number that's going to get booked."
+    },
+    {
+      "start": 332.8,
+      "end": 334.2,
+      "text": "This is the benchmark we're going to be talking about."
+    },
+    {
+      "start": 334.8,
+      "end": 335.86,
+      "text": "The math is simple."
+    },
+    {
+      "start": 336.28,
+      "end": 340.84,
+      "text": "You take the number of calls that got booked divided by the number of inbound customer calls."
+    },
+    {
+      "start": 341.18,
+      "end": 342.42,
+      "text": "And that's your booking rate."
+    },
+    {
+      "start": 343.02,
+      "end": 348.4,
+      "text": "If you had 100 inbound calls last week and 80 got booked, you're at 80%."
+    },
+    {
+      "start": 348.4,
+      "end": 350.72,
+      "text": "Right on the average."
+    },
+    {
+      "start": 351.18,
+      "end": 356.0,
+      "text": "If you had 100 calls come in and only 60 got booked, you might have a problem."
+    },
+    {
+      "start": 356.36,
+      "end": 359.92,
+      "text": "And that problem is showing up on your board the very next day."
+    },
+    {
+      "start": 359.92,
+      "end": 359.98,
+      "text": "Okay."
+    },
+    {
+      "start": 361.32,
+      "end": 362.68,
+      "text": "Depending on the software you're coming in with."
+    },
+    {
+      "start": 362.68,
+      "end": 363.56,
+      "text": "Depending on the way your company is running on."
+    },
+    {
+      "start": 363.72,
+      "end": 366.06,
+      "text": "This number should be fairly simple to pull."
+    },
+    {
+      "start": 366.42,
+      "end": 369.36,
+      "text": "Most modern field service platforms track this for you."
+    },
+    {
+      "start": 369.54,
+      "end": 371.96,
+      "text": "But there's one hurdle to watch for."
+    },
+    {
+      "start": 372.3,
+      "end": 374.54,
+      "text": "And it's the one that trips most managers up."
+    },
+    {
+      "start": 374.84,
+      "end": 377.84,
+      "text": "If your company isn't classifying calls properly,"
+    },
+    {
+      "start": 378.24,
+      "end": 380.88,
+      "text": "if every call coming in gets lumped together."
+    },
+    {
+      "start": 381.14,
+      "end": 386.1,
+      "text": "So think about sales calls, billing questions, complaints, vendor calls,"
+    },
+    {
+      "start": 386.62,
+      "end": 388.46,
+      "text": "everybody's favorite, telemarketers."
+    },
+    {
+      "start": 388.66,
+      "end": 390.9,
+      "text": "If all of that is getting lumped in,"
+    },
+    {
+      "start": 390.9,
+      "end": 392.48,
+      "text": "your booking rate is going to be at 80%."
+    },
+    {
+      "start": 392.48,
+      "end": 392.54,
+      "text": "Okay."
+    },
+    {
+      "start": 392.54,
+      "end": 392.66,
+      "text": "So if you have a company that's coming in and you're trying to get booked,"
+    },
+    {
+      "start": 392.66,
+      "end": 397.74,
+      "text": "going to look way worse than it actually is. You'd be dividing booked appointments by every"
+    },
+    {
+      "start": 397.74,
+      "end": 402.02,
+      "text": "call that ever comes through the door, including calls that were never going to be booked in the"
+    },
+    {
+      "start": 402.02,
+      "end": 408.96,
+      "text": "first place. So step one is making sure your CSRs are classifying calls correctly. Sales"
+    },
+    {
+      "start": 408.96,
+      "end": 415.56,
+      "text": "opportunities versus everything else. Even without perfect classification, you can pull the last"
+    },
+    {
+      "start": 415.56,
+      "end": 420.1,
+      "text": "month or two to get just a reasonable average to start working with. Think about it like your"
+    },
+    {
+      "start": 420.1,
+      "end": 425.38,
+      "text": "baseline. Now, here's the deal. Every service manager is going to face a slow board period."
+    },
+    {
+      "start": 426.04,
+      "end": 431.96,
+      "text": "Seasonality, weather, slow call volume. I mean, it happens. But what separates strong managers"
+    },
+    {
+      "start": 431.96,
+      "end": 437.32,
+      "text": "from reactive ones is what they do when it happens. The first thing is, don't panic."
+    },
+    {
+      "start": 437.98,
+      "end": 445.38,
+      "text": "Just work this playbook. So it starts like this. Step one is work your pending and unsold call list."
+    },
+    {
+      "start": 445.82,
+      "end": 449.2,
+      "text": "This is the fastest, free way to fill the board."
+    },
+    {
+      "start": 449.56,
+      "end": 450.08,
+      "text": "And by freeway, I mean, it's the fastest way to fill the board."
+    },
+    {
+      "start": 450.08,
+      "end": 455.18,
+      "text": "I mean, you've already paid for the leads. So technically, it's free. But you paid for the"
+    },
+    {
+      "start": 455.18,
+      "end": 461.1,
+      "text": "leads. Now you're going to close on them. Listen, every unsold job, every deferred repair, every"
+    },
+    {
+      "start": 461.1,
+      "end": 468.72,
+      "text": "customer who said maybe later is a potential to get your board full. Call back every unsold job"
+    },
+    {
+      "start": 468.72,
+      "end": 476.14,
+      "text": "from the last 30, 60, 90 days. Not just the recent ones. Go deep. A customer who said no"
+    },
+    {
+      "start": 476.14,
+      "end": 480.06,
+      "text": "three weeks ago might be ready now. That list is the fastest way to fill the board."
+    },
+    {
+      "start": 480.08,
+      "end": 488.36,
+      "text": "The second step is check your booking rate and make sure and be communicating with your dispatch"
+    },
+    {
+      "start": 488.36,
+      "end": 493.82,
+      "text": "team. What's the number this week compared to last? Are we missing calls? Are we converting"
+    },
+    {
+      "start": 493.82,
+      "end": 499.58,
+      "text": "at our target? Sometimes the issue isn't demand. It's how the calls are being handled before they"
+    },
+    {
+      "start": 499.58,
+      "end": 505.32,
+      "text": "ever hit the board. If your booking rate has slipped, that's a coaching and CSR conversation,"
+    },
+    {
+      "start": 505.32,
+      "end": 509.72,
+      "text": "not a marketing one. Step three, coordinate with marketing."
+    },
+    {
+      "start": 510.08,
+      "end": 516.18,
+      "text": "If your booking rate is solid and demand is genuinely low, now you've earned the marketing"
+    },
+    {
+      "start": 516.18,
+      "end": 521.8,
+      "text": "conversation. And don't sit on it. You need to escalate this the same day you see the trend"
+    },
+    {
+      "start": 521.8,
+      "end": 526.76,
+      "text": "and bring data to that conversation. We'll come back to that one in just a second."
+    },
+    {
+      "start": 527.0,
+      "end": 531.48,
+      "text": "Step four, use the slow time productively. If the board really is just going to be light,"
+    },
+    {
+      "start": 532.0,
+      "end": 537.04,
+      "text": "don't let your tech sit idle. Slow days are actually some of the best opportunity"
+    },
+    {
+      "start": 537.04,
+      "end": 540.06,
+      "text": "to do the coaching and development work that gets squeezed out of your head."
+    },
+    {
+      "start": 540.08,
+      "end": 544.68,
+      "text": "Not that you should be squeezing them out on the busy days, but you know what I mean."
+    },
+    {
+      "start": 545.64,
+      "end": 549.88,
+      "text": "Some of that stuff could be ride-alongs with the tech, running a training session,"
+    },
+    {
+      "start": 550.4,
+      "end": 554.92,
+      "text": "doing truck inspections, making sure you have a one-to-one that you maybe had to push off."
+    },
+    {
+      "start": 555.2,
+      "end": 559.9,
+      "text": "Although by the end of this, you won't ever push them off anymore. So the truth is your"
+    },
+    {
+      "start": 559.9,
+      "end": 564.7,
+      "text": "team will appreciate it. And you'll come out of the slow period much, much stronger."
+    },
+    {
+      "start": 565.28,
+      "end": 570.0,
+      "text": "Here's where this becomes powerful for you as a service manager. And it's the difference between"
+    },
+    {
+      "start": 570.0,
+      "end": 574.96,
+      "text": "being seen as the guy with the empty board and being seen as the leader who runs the department."
+    },
+    {
+      "start": 576.34,
+      "end": 580.7,
+      "text": "When you walk into a weekly leadership meeting, you've got data to bring to the table."
+    },
+    {
+      "start": 581.48,
+      "end": 587.0,
+      "text": "You're not saying my board's empty and I don't know why. You're saying my board filled rate"
+    },
+    {
+      "start": 587.0,
+      "end": 593.94,
+      "text": "is at 65% and our call booking rate dropped from 82 to 71 over the last two weeks."
+    },
+    {
+      "start": 594.44,
+      "end": 597.48,
+      "text": "We've got a booking problem, not a marketing problem."
+    },
+    {
+      "start": 598.68,
+      "end": 599.98,
+      "text": "That changes the entire system."
+    },
+    {
+      "start": 600.0,
+      "end": 604.3,
+      "text": "That changes the entire conversation. Now your owner isn't reacting to the marketing budget."
+    },
+    {
+      "start": 604.98,
+      "end": 609.88,
+      "text": "They're looking at training. They're looking at CSR performance. They're looking at scripts"
+    },
+    {
+      "start": 609.88,
+      "end": 614.74,
+      "text": "and call coaching. You went from presenting a problem to presenting a diagnosis."
+    },
+    {
+      "start": 616.1,
+      "end": 621.4,
+      "text": "That's a different position to operate from. And it's the position you want to be in every"
+    },
+    {
+      "start": 621.4,
+      "end": 626.06,
+      "text": "single time you walk into that room. So here's some action steps for this module."
+    },
+    {
+      "start": 626.44,
+      "end": 628.86,
+      "text": "Pull your board fill rate for this week."
+    },
+    {
+      "start": 628.86,
+      "end": 631.8,
+      "text": "And pull your call booking rate for the same week."
+    },
+    {
+      "start": 632.54,
+      "end": 636.16,
+      "text": "Booked calls divided by capacity gives you your fill rate."
+    },
+    {
+      "start": 636.72,
+      "end": 640.4,
+      "text": "Booked calls divided by inbound calls gives you your booking rate."
+    },
+    {
+      "start": 640.84,
+      "end": 645.58,
+      "text": "Write both of those numbers down. Those become tracked KPIs in Pillar 3,"
+    },
+    {
+      "start": 645.86,
+      "end": 649.0,
+      "text": "and they're the two numbers you're going to bring to your next leadership meeting."
+    },
+    {
+      "start": 649.84,
+      "end": 652.02,
+      "text": "Here's what I want you to take away from this module."
+    },
+    {
+      "start": 652.72,
+      "end": 658.34,
+      "text": "Board management isn't a back office task to check off. It's daily leadership in its most"
+    },
+    {
+      "start": 658.34,
+      "end": 658.84,
+      "text": "visible way."
+    },
+    {
+      "start": 658.86,
+      "end": 665.3,
+      "text": "Your techs only earn when there's work to do. Your department only profits when capacity is"
+    },
+    {
+      "start": 665.3,
+      "end": 670.58,
+      "text": "being used. And your team only trusts you when they see you keeping that board full."
+    },
+    {
+      "start": 670.92,
+      "end": 675.28,
+      "text": "Because a full board is one of the most visible signs of a competent leader."
+    },
+    {
+      "start": 676.22,
+      "end": 681.38,
+      "text": "Three touches a day. Two numbers you always know. One playbook when things get slow."
+    },
+    {
+      "start": 682.68,
+      "end": 685.14,
+      "text": "That's how you manage the heartbeat of your department."
+    },
+    {
+      "start": 685.92,
+      "end": 688.84,
+      "text": "Listen, in the next module, we're going to close the loop,"
+    },
+    {
+      "start": 688.84,
+      "end": 692.38,
+      "text": "on the daily operating system with the end-of-the-day review."
+    },
+    {
+      "start": 692.88,
+      "end": 697.9,
+      "text": "This is one of the most underrated habit in this entire pillar, and the piece that ties your"
+    },
+    {
+      "start": 697.9,
+      "end": 703.16,
+      "text": "morning prep, your morning huddle, and your board management into one continuous rhythm."
+    },
+    {
+      "start": 703.8,
+      "end": 709.48,
+      "text": "Most managers skip it, walk in cold to the next morning, and start reactive mode all over again."
+    },
+    {
+      "start": 709.84,
+      "end": 713.36,
+      "text": "We're going to fix that. And we will see you in the next module."
+    }
+  ],
+  "transcript_text": "Welcome back. You've got your time block built. Your huddle is running. Your team starts the day focused. Now I want to talk to you about what you're actually managing throughout the rest of the day. And that's your dispatch board. The dispatch board is the heartbeat of your department. It tells you in real time whether your operation is healthy or in trouble. And here's the truth. Most service managers check the board, but they don't actively manage it. There's a big difference between those two things. They glance at it in the morning, glance at it again around lunchtime. I know you guys don't take lunch. And then they glance at it again one more time before they leave for the day. Then they wonder why they're constantly putting out fires they didn't see coming. Today, I'm going to show you what active dispatch board management looks like. Why board filled rate is one of the most important metrics you own and the one number you have to know before you ever start a conversation about why the board didn't fill. Let me make sure we're on the same page about what board fill rate is, because I've talked to managers who track revenue and close rate, but have never actually calculated this number. Board filled rate is simply the percentage of your available text capacity that is filled with book calls. The math's pretty straightforward. Booked calls divided by total capacity times 100. So, for example, if you have five techs who can run four calls each, your capacity is 20 calls. If you've got 16 calls booked, your board filled rate is 80%. Now, here's why this number matters more than most managers realize. It's a real-time pulse on the health of your entire operation. A low fill rate means a revenue gap. Idle techs. Low morale. And money sitting on the table. A board filled rate over 90 or 100% sounds good, but it can come with its own problems. Burnout. Customer complaints from rushing calls. For most companies, 80% is the sweet spot. That keeps them productive, profitable, and sustainable. Your job as a service manager is to make sure that board stays in the zone. Not the dispatcher's job. Not the CSR's job. It's your job. You own the outcome. And when you know the board filled rate every single day, you stop being surprised by your numbers at the end of the month. So, what does active dispatch board management actually look like in practice? It happens three times a day. Every day. I call it the three-touch rhythm. Touch one. The morning review. This is the part of your morning prep block before the huddle. What's today's fill rate? What's tomorrow's look like? What's the rest of the week? You're identifying soft days. You're identifying early, so you can communicate that with your CSRs and DSRs, and it also gives everybody enough time to get it filled, so you're not scrambling at the end of the day. The second touch point is the midday check. Around 11 or 12 o'clock, you want to just check in. How did the morning go? Did calls cancel or get pushed? Did anything new come in? This is your moment to course correct before the afternoon. If today is looking thin, you start working with your dispatch team to solve that problem now. Not at 3 o'clock when there's nothing left to do about it. Touch three. The end-of-the-day preview. Before you close out, you're looking at tomorrow's board. What does it look like? Are there gaps? Can they be filled tonight with pending callbacks or follow-up calls? The best service managers never let tomorrow's board be a surprise. Three touches. Five minutes each. Total time invested, 15 minutes a day. Total impact is the board stays full and the department stays... profitable. That's what active management looks like. Now, here's where I want you to slow down because this part, most service managers get wrong. When the board isn't full, there's a right order to look in. And the instinct almost every single time is to point at the marketing department. The phone's not ringing enough. We need more leads. We need to spend more on ads. And listen, marketing definitely matters. If the phone genuinely isn't ringing, you can't book calls, but marketing isn't the first place to look. The first place to look is your call booking rate. Because here's what I see all the time. The calls are coming in. The leads are there. The phone is ringing, but the CSRs aren't converting those calls into booked appointments. And every call that comes in and doesn't get booked is a call that should have been on your board and isn't. So before you ever bring a board problem to the leadership team, you need to know your call booking rate. Let me explain exactly. Exactly what this is and how to find it. Call booking rate is the percentage of inbound customer calls. They get booked into actual appointments. Typically, it's going to be a blended average, meaning you're going to have new customers calling in for the first time and existing customers calling back for service. And all that's going to be rolled into one number. Most companies aim for around 80% on the blended average. Some aim higher. Some are set a little bit lower than they'd honestly like to admit. But 80% is the number that's going to get booked. 80% is the number that's going to get booked. This is the benchmark we're going to be talking about. The math is simple. You take the number of calls that got booked divided by the number of inbound customer calls. And that's your booking rate. If you had 100 inbound calls last week and 80 got booked, you're at 80%. Right on the average. If you had 100 calls come in and only 60 got booked, you might have a problem. And that problem is showing up on your board the very next day. Okay. Depending on the software you're coming in with. Depending on the way your company is running on. This number should be fairly simple to pull. Most modern field service platforms track this for you. But there's one hurdle to watch for. And it's the one that trips most managers up. If your company isn't classifying calls properly, if every call coming in gets lumped together. So think about sales calls, billing questions, complaints, vendor calls, everybody's favorite, telemarketers. If all of that is getting lumped in, your booking rate is going to be at 80%. Okay. So if you have a company that's coming in and you're trying to get booked, going to look way worse than it actually is. You'd be dividing booked appointments by every call that ever comes through the door, including calls that were never going to be booked in the first place. So step one is making sure your CSRs are classifying calls correctly. Sales opportunities versus everything else. Even without perfect classification, you can pull the last month or two to get just a reasonable average to start working with. Think about it like your baseline. Now, here's the deal. Every service manager is going to face a slow board period. Seasonality, weather, slow call volume. I mean, it happens. But what separates strong managers from reactive ones is what they do when it happens. The first thing is, don't panic. Just work this playbook. So it starts like this. Step one is work your pending and unsold call list. This is the fastest, free way to fill the board. And by freeway, I mean, it's the fastest way to fill the board. I mean, you've already paid for the leads. So technically, it's free. But you paid for the leads. Now you're going to close on them. Listen, every unsold job, every deferred repair, every customer who said maybe later is a potential to get your board full. Call back every unsold job from the last 30, 60, 90 days. Not just the recent ones. Go deep. A customer who said no three weeks ago might be ready now. That list is the fastest way to fill the board. The second step is check your booking rate and make sure and be communicating with your dispatch team. What's the number this week compared to last? Are we missing calls? Are we converting at our target? Sometimes the issue isn't demand. It's how the calls are being handled before they ever hit the board. If your booking rate has slipped, that's a coaching and CSR conversation, not a marketing one. Step three, coordinate with marketing. If your booking rate is solid and demand is genuinely low, now you've earned the marketing conversation. And don't sit on it. You need to escalate this the same day you see the trend and bring data to that conversation. We'll come back to that one in just a second. Step four, use the slow time productively. If the board really is just going to be light, don't let your tech sit idle. Slow days are actually some of the best opportunity to do the coaching and development work that gets squeezed out of your head. Not that you should be squeezing them out on the busy days, but you know what I mean. Some of that stuff could be ride-alongs with the tech, running a training session, doing truck inspections, making sure you have a one-to-one that you maybe had to push off. Although by the end of this, you won't ever push them off anymore. So the truth is your team will appreciate it. And you'll come out of the slow period much, much stronger. Here's where this becomes powerful for you as a service manager. And it's the difference between being seen as the guy with the empty board and being seen as the leader who runs the department. When you walk into a weekly leadership meeting, you've got data to bring to the table. You're not saying my board's empty and I don't know why. You're saying my board filled rate is at 65% and our call booking rate dropped from 82 to 71 over the last two weeks. We've got a booking problem, not a marketing problem. That changes the entire system. That changes the entire conversation. Now your owner isn't reacting to the marketing budget. They're looking at training. They're looking at CSR performance. They're looking at scripts and call coaching. You went from presenting a problem to presenting a diagnosis. That's a different position to operate from. And it's the position you want to be in every single time you walk into that room. So here's some action steps for this module. Pull your board fill rate for this week. And pull your call booking rate for the same week. Booked calls divided by capacity gives you your fill rate. Booked calls divided by inbound calls gives you your booking rate. Write both of those numbers down. Those become tracked KPIs in Pillar 3, and they're the two numbers you're going to bring to your next leadership meeting. Here's what I want you to take away from this module. Board management isn't a back office task to check off. It's daily leadership in its most visible way. Your techs only earn when there's work to do. Your department only profits when capacity is being used. And your team only trusts you when they see you keeping that board full. Because a full board is one of the most visible signs of a competent leader. Three touches a day. Two numbers you always know. One playbook when things get slow. That's how you manage the heartbeat of your department. Listen, in the next module, we're going to close the loop, on the daily operating system with the end-of-the-day review. This is one of the most underrated habit in this entire pillar, and the piece that ties your morning prep, your morning huddle, and your board management into one continuous rhythm. Most managers skip it, walk in cold to the next morning, and start reactive mode all over again. We're going to fix that. And we will see you in the next module.",
+  "summary": "This lesson explains how to actively manage the dispatch board to ensure it stays full, focusing on the board fill rate and call booking rate. It emphasizes the importance of checking the board three times a day and using a playbook to address slow periods.",
+  "key_points": [
+    "Board fill rate is crucial for operation health",
+    "Call booking rate is essential for identifying issues",
+    "Three-touch rhythm: morning review, midday check, end-of-day preview",
+    "Prioritize pending and unsold calls during slow periods",
+    "Use slow days productively for coaching and development"
+  ],
+  "tags": [
+    "dispatch",
+    "board management",
+    "service management",
+    "call booking",
+    "fill rate",
+    "csr",
+    "leadership",
+    "operational health"
+  ]
+}

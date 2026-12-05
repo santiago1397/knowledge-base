@@ -1,0 +1,643 @@
+{
+  "course": "service-manager-academy",
+  "code": "8b19d778",
+  "title": "Pillar 3 | Module 3: Reading Your Numbers",
+  "duration": "8m00s",
+  "source_url": "https://www.skool.com/servicemanageracademy/classroom/151bb9f0?md=8b19d778eb994a8b9f79f82260715d75",
+  "video_url": "https://stream.video.skool.com/bK2Q7f01hBpWqf01HT8diABxz8kpZDGjDHnAPzDmuLWD00.m3u8",
+  "video_file": "8b19d778_pillar-3-module-3-reading-your-numbers [586711bd].mp4",
+  "content_md": "# Pillar 3 | Module 3: Reading Your Numbers\n\n- Code: 8b19d778\n- Source: https://www.skool.com/servicemanageracademy/classroom/151bb9f0?md=8b19d778eb994a8b9f79f82260715d75\n\n## Description\n\n_(no description)_\n",
+  "transcript": [
+    {
+      "start": 12.78,
+      "end": 18.5,
+      "text": "Welcome back to module three, man, we are plugging along here and I'm excited and really"
+    },
+    {
+      "start": 18.5,
+      "end": 19.94,
+      "text": "you're about at the halfway point."
+    },
+    {
+      "start": 20.1,
+      "end": 24.22,
+      "text": "So I just want to take a moment and celebrate that because that is a really, really big"
+    },
+    {
+      "start": 24.22,
+      "end": 24.62,
+      "text": "deal."
+    },
+    {
+      "start": 25.04,
+      "end": 29.66,
+      "text": "And, um, man, as you're implementing these things, as we're going, I know that you're"
+    },
+    {
+      "start": 29.66,
+      "end": 33.9,
+      "text": "already seeing a difference in your business and your team and your leadership."
+    },
+    {
+      "start": 34.2,
+      "end": 38.54,
+      "text": "And I'm just, I'm very, very excited to, uh, to be a part of that and excited to be part"
+    },
+    {
+      "start": 38.54,
+      "end": 39.4,
+      "text": "of this journey with you."
+    },
+    {
+      "start": 39.4,
+      "end": 44.06,
+      "text": "So listen, in the first module, module one of this pillar, we talked about the three"
+    },
+    {
+      "start": 44.06,
+      "end": 46.66,
+      "text": "ways most managers get KPIs wrong."
+    },
+    {
+      "start": 46.92,
+      "end": 52.78,
+      "text": "And one of the biggest ways was knowing the numbers, but never using them as an actual"
+    },
+    {
+      "start": 52.78,
+      "end": 54.88,
+      "text": "coaching conversation."
+    },
+    {
+      "start": 55.38,
+      "end": 59.98,
+      "text": "In module two, we introduced the daily scorecard as a tool that changes that."
+    },
+    {
+      "start": 60.26,
+      "end": 62.54,
+      "text": "And I know that you've been using that."
+    },
+    {
+      "start": 62.68,
+      "end": 66.06,
+      "text": "So I'm very confident that you got a really good feeling on this and which means you're"
+    },
+    {
+      "start": 66.06,
+      "end": 68.02,
+      "text": "gonna be ready to dive in on this one."
+    },
+    {
+      "start": 68.02,
+      "end": 69.32,
+      "text": "So now."
+    },
+    {
+      "start": 69.4,
+      "end": 75.36,
+      "text": "I want to tackle the part that most managers skip, how to actually read what your numbers"
+    },
+    {
+      "start": 75.36,
+      "end": 79.72,
+      "text": "are telling you because data by itself doesn't do anything."
+    },
+    {
+      "start": 80.06,
+      "end": 84.9,
+      "text": "A number on a scorecard is just a number until you understand what causes it."
+    },
+    {
+      "start": 85.24,
+      "end": 88.9,
+      "text": "And until you understand the cause, you can't fix it."
+    },
+    {
+      "start": 89.46,
+      "end": 94.9,
+      "text": "You end up making general announcements that don't change behavior and then wonder why"
+    },
+    {
+      "start": 94.9,
+      "end": 95.78,
+      "text": "nothing's improving."
+    },
+    {
+      "start": 96.0,
+      "end": 99.38,
+      "text": "In this module, we're going to turn your scorecard from a report."
+    },
+    {
+      "start": 99.56,
+      "end": 101.56,
+      "text": "Into a diagnostic tool."
+    },
+    {
+      "start": 101.82,
+      "end": 105.56,
+      "text": "And once you can read your numbers like that, everything changes."
+    },
+    {
+      "start": 106.3,
+      "end": 110.88,
+      "text": "Picture a manager who tracks his numbers, but doesn't know how to read them."
+    },
+    {
+      "start": 111.18,
+      "end": 112.44,
+      "text": "Average tickets down this week."
+    },
+    {
+      "start": 112.58,
+      "end": 113.92,
+      "text": "He mentions it at the huddle."
+    },
+    {
+      "start": 114.22,
+      "end": 115.78,
+      "text": "Hey, average tickets are low."
+    },
+    {
+      "start": 115.86,
+      "end": 116.48,
+      "text": "Let's bring them up."
+    },
+    {
+      "start": 117.12,
+      "end": 117.78,
+      "text": "Nothing changes."
+    },
+    {
+      "start": 118.16,
+      "end": 119.58,
+      "text": "He says it again next week."
+    },
+    {
+      "start": 119.94,
+      "end": 120.7,
+      "text": "Still nothing."
+    },
+    {
+      "start": 121.14,
+      "end": 126.52,
+      "text": "The problem isn't that he doesn't have the data is that he doesn't know what the data"
+    },
+    {
+      "start": 126.52,
+      "end": 128.06,
+      "text": "actually is telling him."
+    },
+    {
+      "start": 128.32,
+      "end": 129.36,
+      "text": "Is your average."
+    },
+    {
+      "start": 129.52,
+      "end": 134.48,
+      "text": "Ticket low because texts aren't presenting options or because they're not doing a thorough"
+    },
+    {
+      "start": 134.48,
+      "end": 138.68,
+      "text": "inspection, or maybe it's because they're discounting without authorization."
+    },
+    {
+      "start": 139.64,
+      "end": 143.82,
+      "text": "Maybe it's because one tech is dragging the average ticket of everyone else down."
+    },
+    {
+      "start": 144.9,
+      "end": 149.64,
+      "text": "Each of those is a completely different problem with a completely different solution."
+    },
+    {
+      "start": 150.24,
+      "end": 155.1,
+      "text": "And if you don't know which one it is, your correction is just noise."
+    },
+    {
+      "start": 155.8,
+      "end": 159.18,
+      "text": "Now picture a manager who reads the scorecard like a diagnostic."
+    },
+    {
+      "start": 160.12,
+      "end": 161.98,
+      "text": "She sees average ticket is down."
+    },
+    {
+      "start": 161.98,
+      "end": 168.64,
+      "text": "She pulls the individual breakdown and notices it's one specific tech dragging down the average."
+    },
+    {
+      "start": 169.34,
+      "end": 174.1,
+      "text": "She rides along with him the next day and watches him skip the full system inspection"
+    },
+    {
+      "start": 174.1,
+      "end": 176.48,
+      "text": "on two of the three calls."
+    },
+    {
+      "start": 177.22,
+      "end": 182.06,
+      "text": "Now she has a specific coaching conversation about a specific behavior."
+    },
+    {
+      "start": 182.74,
+      "end": 185.44,
+      "text": "Now the awareness for the technician is there."
+    },
+    {
+      "start": 185.68,
+      "end": 186.92,
+      "text": "And then what happens?"
+    },
+    {
+      "start": 187.02,
+      "end": 189.24,
+      "text": "Your average ticket is back to target."
+    },
+    {
+      "start": 189.36,
+      "end": 190.62,
+      "text": "Within a week or so."
+    },
+    {
+      "start": 191.0,
+      "end": 192.12,
+      "text": "And here's the deal."
+    },
+    {
+      "start": 192.46,
+      "end": 196.1,
+      "text": "If it's not back within a week or so, then you have an issue with the technician."
+    },
+    {
+      "start": 196.58,
+      "end": 201.04,
+      "text": "So I'll say this, your technicians, it all comes down to two things."
+    },
+    {
+      "start": 201.04,
+      "end": 205.46,
+      "text": "Like most things are in two buckets, its ability or its willingness."
+    },
+    {
+      "start": 206.48,
+      "end": 212.24,
+      "text": "Your tech has the ability to give all the options or to give multiple options or to do"
+    },
+    {
+      "start": 212.24,
+      "end": 215.38,
+      "text": "the inspections the way that your company wants it done."
+    },
+    {
+      "start": 216.38,
+      "end": 218.18,
+      "text": "But if they don't have the willingness,"
+    },
+    {
+      "start": 218.18,
+      "end": 219.32,
+      "text": "this is when they're going to have to do it."
+    },
+    {
+      "start": 219.32,
+      "end": 224.82,
+      "text": "This is when that is going to become super easy to identify, because if the next week"
+    },
+    {
+      "start": 224.82,
+      "end": 228.64,
+      "text": "and the next week you're having the same conversation, that's okay."
+    },
+    {
+      "start": 228.64,
+      "end": 231.1,
+      "text": "We know now it's not a, that's not what it is."
+    },
+    {
+      "start": 231.1,
+      "end": 234.4,
+      "text": "We have to figure it out because there's nothing you can do about willingness."
+    },
+    {
+      "start": 234.88,
+      "end": 239.56,
+      "text": "But so with the two examples though, same data, completely different outcome because"
+    },
+    {
+      "start": 239.58,
+      "end": 244.2,
+      "text": "she knew how to read it and she knew what it meant and she knew what actions to take."
+    },
+    {
+      "start": 244.8,
+      "end": 248.38,
+      "text": "Let me give you a diagnostic guide for each of the five KPIs."
+    },
+    {
+      "start": 248.38,
+      "end": 248.44,
+      "text": "Okay."
+    },
+    {
+      "start": 248.44,
+      "end": 248.54,
+      "text": "Okay."
+    },
+    {
+      "start": 248.54,
+      "end": 248.82,
+      "text": "Okay."
+    },
+    {
+      "start": 248.82,
+      "end": 248.88,
+      "text": "Okay."
+    },
+    {
+      "start": 248.88,
+      "end": 248.94,
+      "text": "Okay."
+    },
+    {
+      "start": 248.94,
+      "end": 249.08,
+      "text": "Okay."
+    },
+    {
+      "start": 249.08,
+      "end": 249.14,
+      "text": "Okay."
+    },
+    {
+      "start": 249.14,
+      "end": 249.24,
+      "text": "Okay."
+    },
+    {
+      "start": 249.24,
+      "end": 249.28,
+      "text": "Okay."
+    },
+    {
+      "start": 249.28,
+      "end": 249.3,
+      "text": "Okay."
+    },
+    {
+      "start": 249.56,
+      "end": 249.6,
+      "text": "Okay."
+    },
+    {
+      "start": 249.6,
+      "end": 249.62,
+      "text": "Okay."
+    },
+    {
+      "start": 250.42,
+      "end": 253.66,
+      "text": "Here's what you look at first and what it usually means."
+    },
+    {
+      "start": 254.82,
+      "end": 256.26,
+      "text": "Revenue per tech is low."
+    },
+    {
+      "start": 256.72,
+      "end": 258.96,
+      "text": "First question, is the board full?"
+    },
+    {
+      "start": 259.56,
+      "end": 264.42,
+      "text": "If the techs aren't getting enough calls, that's a dispatcher marketing problem, not"
+    },
+    {
+      "start": 264.42,
+      "end": 266.0,
+      "text": "a performance problem from your technician."
+    },
+    {
+      "start": 266.6,
+      "end": 271.46,
+      "text": "If the board is full and revenue per tech is still low, then you're looking at an average"
+    },
+    {
+      "start": 271.46,
+      "end": 273.74,
+      "text": "ticket and a close rate as a culprit."
+    },
+    {
+      "start": 273.98,
+      "end": 279.24,
+      "text": "If the board is full and revenue per tech is still low, then you're looking at an average"
+    },
+    {
+      "start": 279.24,
+      "end": 285.42,
+      "text": "ticket or a close rate as the culprit. So let's dig into that a little bit deeper. So average"
+    },
+    {
+      "start": 285.42,
+      "end": 290.86,
+      "text": "ticket is low. Pull the individual tech calls for the past, let's call it week. If your average"
+    },
+    {
+      "start": 290.86,
+      "end": 296.76,
+      "text": "ticket's low, then pull the individual tech breakdown first. Is this everyone or just one tech?"
+    },
+    {
+      "start": 297.48,
+      "end": 303.12,
+      "text": "If it's everyone, you have a training issue. Techs aren't presenting full options or doing"
+    },
+    {
+      "start": 303.12,
+      "end": 309.46,
+      "text": "complete inspections. If this is one person, that's a targeted coaching conversation. Don't"
+    },
+    {
+      "start": 309.46,
+      "end": 315.44,
+      "text": "treat a one-person problem like a team problem. Board full rate is low. This one almost always"
+    },
+    {
+      "start": 315.44,
+      "end": 320.98,
+      "text": "starts outside your tech team. Look at call volume, dispatch efficiency, and booked appointment rate."
+    },
+    {
+      "start": 321.6,
+      "end": 328.28,
+      "text": "This is usually a conversation with dispatch, not a tech accountability issue. This is usually a"
+    },
+    {
+      "start": 328.28,
+      "end": 332.94,
+      "text": "technician with your dispatcher or even your marketing team, but it's not a tech"
+    },
+    {
+      "start": 332.94,
+      "end": 333.1,
+      "text": "accountability issue. This is usually a technician with your dispatcher or even your"
+    },
+    {
+      "start": 333.1,
+      "end": 333.12,
+      "text": "tech accountability issue. This is usually a technician with your dispatcher or even your"
+    },
+    {
+      "start": 333.12,
+      "end": 340.38,
+      "text": "issue, but it is an indicator. Close rate is low. This one is almost always communication and trust"
+    },
+    {
+      "start": 340.38,
+      "end": 345.62,
+      "text": "issues. Techs who struggle to close are usually not building enough rapport, not presenting options"
+    },
+    {
+      "start": 345.62,
+      "end": 353.82,
+      "text": "clearly, or quoting without explaining the value. This is your ride-along target. Go see it live"
+    },
+    {
+      "start": 353.82,
+      "end": 360.62,
+      "text": "before you coach it. Callbacks are high. This is a deal with quality and thoroughness."
+    },
+    {
+      "start": 360.62,
+      "end": 367.5,
+      "text": "The techs either didn't diagnose correctly the first time or didn't communicate the full scope"
+    },
+    {
+      "start": 367.5,
+      "end": 374.0,
+      "text": "of the problem. High callbacks almost always trace back to rushing, moving to the next call"
+    },
+    {
+      "start": 374.0,
+      "end": 380.24,
+      "text": "instead of doing the current one right. This is both coaching conversation and culture conversation."
+    },
+    {
+      "start": 380.92,
+      "end": 387.72,
+      "text": "Reading your numbers means knowing what each KPI is actually telling you and who or what to look at"
+    },
+    {
+      "start": 387.72,
+      "end": 389.64,
+      "text": "first when something's off."
+    },
+    {
+      "start": 390.62,
+      "end": 396.66,
+      "text": "Per tech points to board full and ticket size. Average ticket points to an individual tech habit."
+    },
+    {
+      "start": 397.5,
+      "end": 403.96,
+      "text": "Board fill points to dispatch and maybe marketing. Close rate points to trust and communication."
+    },
+    {
+      "start": 404.78,
+      "end": 411.42,
+      "text": "Callbacks point to quality and thoroughness. Here's your action step. Open your scorecard"
+    },
+    {
+      "start": 411.42,
+      "end": 417.78,
+      "text": "right now and find the one number that's the furthest away from your target. Use the diagnostic"
+    },
+    {
+      "start": 417.78,
+      "end": 420.6,
+      "text": "from this model to trace it back to the root cause."
+    },
+    {
+      "start": 421.34,
+      "end": 427.86,
+      "text": "Now, don't just name the symptom. Find the behavior behind it. In the next module,"
+    },
+    {
+      "start": 428.1,
+      "end": 432.52,
+      "text": "we're going to take what you just found and turn it into a real coaching conversation"
+    },
+    {
+      "start": 432.52,
+      "end": 439.1,
+      "text": "because the numbers tell you what. The coaching conversation is how you actually fix it."
+    },
+    {
+      "start": 439.48,
+      "end": 445.0,
+      "text": "And listen, before we jump off this module, as always, we have open office hours. You've got"
+    },
+    {
+      "start": 445.0,
+      "end": 449.82,
+      "text": "to use them. You got to leverage them. If you're struggling or you're hung up, please don't live"
+    },
+    {
+      "start": 449.82,
+      "end": 450.6,
+      "text": "in that world. You're going to have to use them. You're going to have to leverage them. You're going"
+    },
+    {
+      "start": 450.62,
+      "end": 450.66,
+      "text": "to have to use them. You're going to have to use them. You're going to have to use them. You're"
+    },
+    {
+      "start": 450.66,
+      "end": 450.74,
+      "text": "going to have to use them. You're going to have to use them. You're going to have to use them."
+    },
+    {
+      "start": 450.74,
+      "end": 457.78,
+      "text": "Jump on these open office hours. Get help. The whole point of this is to help you move forward"
+    },
+    {
+      "start": 457.78,
+      "end": 463.48,
+      "text": "and drive your department and help you in your leadership style. So, if you need any help,"
+    },
+    {
+      "start": 463.48,
+      "end": 465.46,
+      "text": "jump in and we'll see you on the next module."
+    }
+  ],
+  "transcript_text": "Welcome back to module three, man, we are plugging along here and I'm excited and really you're about at the halfway point. So I just want to take a moment and celebrate that because that is a really, really big deal. And, um, man, as you're implementing these things, as we're going, I know that you're already seeing a difference in your business and your team and your leadership. And I'm just, I'm very, very excited to, uh, to be a part of that and excited to be part of this journey with you. So listen, in the first module, module one of this pillar, we talked about the three ways most managers get KPIs wrong. And one of the biggest ways was knowing the numbers, but never using them as an actual coaching conversation. In module two, we introduced the daily scorecard as a tool that changes that. And I know that you've been using that. So I'm very confident that you got a really good feeling on this and which means you're gonna be ready to dive in on this one. So now. I want to tackle the part that most managers skip, how to actually read what your numbers are telling you because data by itself doesn't do anything. A number on a scorecard is just a number until you understand what causes it. And until you understand the cause, you can't fix it. You end up making general announcements that don't change behavior and then wonder why nothing's improving. In this module, we're going to turn your scorecard from a report. Into a diagnostic tool. And once you can read your numbers like that, everything changes. Picture a manager who tracks his numbers, but doesn't know how to read them. Average tickets down this week. He mentions it at the huddle. Hey, average tickets are low. Let's bring them up. Nothing changes. He says it again next week. Still nothing. The problem isn't that he doesn't have the data is that he doesn't know what the data actually is telling him. Is your average. Ticket low because texts aren't presenting options or because they're not doing a thorough inspection, or maybe it's because they're discounting without authorization. Maybe it's because one tech is dragging the average ticket of everyone else down. Each of those is a completely different problem with a completely different solution. And if you don't know which one it is, your correction is just noise. Now picture a manager who reads the scorecard like a diagnostic. She sees average ticket is down. She pulls the individual breakdown and notices it's one specific tech dragging down the average. She rides along with him the next day and watches him skip the full system inspection on two of the three calls. Now she has a specific coaching conversation about a specific behavior. Now the awareness for the technician is there. And then what happens? Your average ticket is back to target. Within a week or so. And here's the deal. If it's not back within a week or so, then you have an issue with the technician. So I'll say this, your technicians, it all comes down to two things. Like most things are in two buckets, its ability or its willingness. Your tech has the ability to give all the options or to give multiple options or to do the inspections the way that your company wants it done. But if they don't have the willingness, this is when they're going to have to do it. This is when that is going to become super easy to identify, because if the next week and the next week you're having the same conversation, that's okay. We know now it's not a, that's not what it is. We have to figure it out because there's nothing you can do about willingness. But so with the two examples though, same data, completely different outcome because she knew how to read it and she knew what it meant and she knew what actions to take. Let me give you a diagnostic guide for each of the five KPIs. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Okay. Here's what you look at first and what it usually means. Revenue per tech is low. First question, is the board full? If the techs aren't getting enough calls, that's a dispatcher marketing problem, not a performance problem from your technician. If the board is full and revenue per tech is still low, then you're looking at an average ticket and a close rate as a culprit. If the board is full and revenue per tech is still low, then you're looking at an average ticket or a close rate as the culprit. So let's dig into that a little bit deeper. So average ticket is low. Pull the individual tech calls for the past, let's call it week. If your average ticket's low, then pull the individual tech breakdown first. Is this everyone or just one tech? If it's everyone, you have a training issue. Techs aren't presenting full options or doing complete inspections. If this is one person, that's a targeted coaching conversation. Don't treat a one-person problem like a team problem. Board full rate is low. This one almost always starts outside your tech team. Look at call volume, dispatch efficiency, and booked appointment rate. This is usually a conversation with dispatch, not a tech accountability issue. This is usually a technician with your dispatcher or even your marketing team, but it's not a tech accountability issue. This is usually a technician with your dispatcher or even your tech accountability issue. This is usually a technician with your dispatcher or even your issue, but it is an indicator. Close rate is low. This one is almost always communication and trust issues. Techs who struggle to close are usually not building enough rapport, not presenting options clearly, or quoting without explaining the value. This is your ride-along target. Go see it live before you coach it. Callbacks are high. This is a deal with quality and thoroughness. The techs either didn't diagnose correctly the first time or didn't communicate the full scope of the problem. High callbacks almost always trace back to rushing, moving to the next call instead of doing the current one right. This is both coaching conversation and culture conversation. Reading your numbers means knowing what each KPI is actually telling you and who or what to look at first when something's off. Per tech points to board full and ticket size. Average ticket points to an individual tech habit. Board fill points to dispatch and maybe marketing. Close rate points to trust and communication. Callbacks point to quality and thoroughness. Here's your action step. Open your scorecard right now and find the one number that's the furthest away from your target. Use the diagnostic from this model to trace it back to the root cause. Now, don't just name the symptom. Find the behavior behind it. In the next module, we're going to take what you just found and turn it into a real coaching conversation because the numbers tell you what. The coaching conversation is how you actually fix it. And listen, before we jump off this module, as always, we have open office hours. You've got to use them. You got to leverage them. If you're struggling or you're hung up, please don't live in that world. You're going to have to use them. You're going to have to leverage them. You're going to have to use them. You're going to have to use them. You're going to have to use them. You're going to have to use them. You're going to have to use them. You're going to have to use them. Jump on these open office hours. Get help. The whole point of this is to help you move forward and drive your department and help you in your leadership style. So, if you need any help, jump in and we'll see you on the next module.",
+  "summary": "This lesson explains how to interpret key performance indicators (KPIs) to identify specific issues and take corrective actions. It emphasizes the importance of diagnosing problems based on individual technician performance rather than making general announcements.",
+  "key_points": [
+    "read numbers as diagnostics",
+    "identify root causes",
+    "target specific behaviors"
+  ],
+  "tags": [
+    "kpi",
+    "diagnostics",
+    "technician",
+    "performance",
+    "coaching",
+    "root_cause",
+    "action"
+  ]
+}

@@ -1,0 +1,751 @@
+{
+  "course": "service-manager-academy",
+  "code": "6a27b094",
+  "title": "Pillar 4 | Module 2: Ride-Along Best Practices",
+  "duration": "7m29s",
+  "source_url": "https://www.skool.com/servicemanageracademy/classroom/d08efec6?md=6a27b09494b54c8a8e35a23c0fb3b5f2",
+  "video_url": "https://stream.video.skool.com/N87qlyE02qTdGMFRy6638nW9WD3Tag7WL7EyrBCf6REs.m3u8",
+  "video_file": "6a27b094_pillar-4-module-2-ride-along-best-practices [3cc7139b].mp4",
+  "content_md": "# Pillar 4 | Module 2: Ride-Along Best Practices\n\n- Code: 6a27b094\n- Source: https://www.skool.com/servicemanageracademy/classroom/d08efec6?md=6a27b09494b54c8a8e35a23c0fb3b5f2\n- Resources:\n  - Ride Along Guide & Worksheet (attached file: Ride_Along_Coaching_Notes_Module_4-2.pdf)\n\n## Description\n\n_(no description)_\n",
+  "transcript": [
+    {
+      "start": 12.02,
+      "end": 19.4,
+      "text": "Welcome back. Listen, in the previous module, we built the Momentum meeting, your weekly structured conversation with every tech."
+    },
+    {
+      "start": 19.8,
+      "end": 24.74,
+      "text": "That's where the relationship gets built, the numbers get reviewed, and the commitments get made."
+    },
+    {
+      "start": 25.08,
+      "end": 32.62,
+      "text": "Now, I want to talk to you about those commitments actually getting tested on the job, in real time, with a real customer."
+    },
+    {
+      "start": 33.26,
+      "end": 34.88,
+      "text": "That's where the ride-alongs come in."
+    },
+    {
+      "start": 35.28,
+      "end": 41.06,
+      "text": "And before we get into how to do them right, I want to address the most common ride-along mistakes first."
+    },
+    {
+      "start": 41.06,
+      "end": 45.9,
+      "text": "Because it's the simplest one, and it's the one that affects the most managers."
+    },
+    {
+      "start": 46.66,
+      "end": 47.98,
+      "text": "They don't do them at all."
+    },
+    {
+      "start": 48.56,
+      "end": 56.88,
+      "text": "Not because they don't care, but because the day gets busy, the board gets full, and ride-along feels like a luxury instead of a necessity."
+    },
+    {
+      "start": 57.22,
+      "end": 59.56,
+      "text": "So they keep getting pushed to next week."
+    },
+    {
+      "start": 59.94,
+      "end": 62.5,
+      "text": "And then next week turns into next month."
+    },
+    {
+      "start": 62.78,
+      "end": 66.7,
+      "text": "And suddenly, you've gone two months without a ride-along with a single tech."
+    },
+    {
+      "start": 67.36,
+      "end": 70.12,
+      "text": "If this sounds familiar, I want you to hear this clearly."
+    },
+    {
+      "start": 70.12,
+      "end": 72.66,
+      "text": "The ride-along is not optional."
+    },
+    {
+      "start": 73.4,
+      "end": 75.94,
+      "text": "It's one of your primary coaching tools."
+    },
+    {
+      "start": 76.76,
+      "end": 83.24,
+      "text": "And everything we've built in this course, the commitments to the momentum meeting, the behavior coaching from the feedback framework,"
+    },
+    {
+      "start": 83.52,
+      "end": 87.38,
+      "text": "it all depends on you actually seeing your tech's work."
+    },
+    {
+      "start": 88.04,
+      "end": 90.0,
+      "text": "You can't coach what you can't see."
+    },
+    {
+      "start": 90.36,
+      "end": 93.68,
+      "text": "Let me show you the difference between a ride-along done wrong and one done right."
+    },
+    {
+      "start": 94.14,
+      "end": 99.3,
+      "text": "Because beyond not doing them at all, there are two other mistakes that show up consistently."
+    },
+    {
+      "start": 99.3,
+      "end": 99.64,
+      "text": "The first one is the right-along."
+    },
+    {
+      "start": 99.64,
+      "end": 99.66,
+      "text": "The right-along is the right-along."
+    },
+    {
+      "start": 99.66,
+      "end": 99.72,
+      "text": "The right-along is the right-along."
+    },
+    {
+      "start": 99.72,
+      "end": 99.78,
+      "text": "The right-along is the right-along."
+    },
+    {
+      "start": 99.78,
+      "end": 99.84,
+      "text": "The right-along is the right-along."
+    },
+    {
+      "start": 99.84,
+      "end": 100.1,
+      "text": "The right-along is the right-along."
+    },
+    {
+      "start": 100.12,
+      "end": 101.28,
+      "text": "The first one is taking over."
+    },
+    {
+      "start": 101.86,
+      "end": 107.78,
+      "text": "The manager hops in the truck, gets to the job, and within five minutes, he's the one talking to the customer."
+    },
+    {
+      "start": 108.28,
+      "end": 109.62,
+      "text": "He's explaining the repair."
+    },
+    {
+      "start": 110.1,
+      "end": 111.42,
+      "text": "He's presenting the options."
+    },
+    {
+      "start": 111.78,
+      "end": 113.96,
+      "text": "He's doing everything the tech should be doing."
+    },
+    {
+      "start": 114.48,
+      "end": 116.74,
+      "text": "He tells himself he's modeling good behavior."
+    },
+    {
+      "start": 117.64,
+      "end": 124.14,
+      "text": "What he's actually doing is taking the rep away from his tech and confirming that when the manager is around,"
+    },
+    {
+      "start": 124.46,
+      "end": 125.98,
+      "text": "the tech does not need to perform."
+    },
+    {
+      "start": 126.78,
+      "end": 128.04,
+      "text": "The manager will handle it."
+    },
+    {
+      "start": 128.44,
+      "end": 130.04,
+      "text": "And the second mistake is overdoing."
+    },
+    {
+      "start": 130.12,
+      "end": 132.28,
+      "text": "Only doing right-alongs when there's a problem."
+    },
+    {
+      "start": 132.74,
+      "end": 136.62,
+      "text": "When a tech's numbers drop, the manager finally schedules a right-along."
+    },
+    {
+      "start": 136.62,
+      "end": 139.0,
+      "text": "The tech knows exactly why they're there."
+    },
+    {
+      "start": 139.36,
+      "end": 144.9,
+      "text": "The whole thing feels like surveillance, and the wall goes up, and coaching opportunity shrinks."
+    },
+    {
+      "start": 145.38,
+      "end": 149.72,
+      "text": "Now, a manager who does right-alongs proactively, not because something went wrong,"
+    },
+    {
+      "start": 149.98,
+      "end": 154.42,
+      "text": "but because development is part of the weekly routine, she gets in the truck."
+    },
+    {
+      "start": 154.9,
+      "end": 157.96,
+      "text": "She sets the context up front so the tech isn't anxious."
+    },
+    {
+      "start": 157.96,
+      "end": 164.62,
+      "text": "She lets the tech run every call without interference, and then debriefs for five minutes after every job."
+    },
+    {
+      "start": 165.4,
+      "end": 167.06,
+      "text": "The tech knows what to expect."
+    },
+    {
+      "start": 167.26,
+      "end": 168.02,
+      "text": "There's no wall."
+    },
+    {
+      "start": 168.36,
+      "end": 174.24,
+      "text": "And because they're doing right-alongs regularly, the coaching feedback from the debrief actually lands."
+    },
+    {
+      "start": 175.14,
+      "end": 176.24,
+      "text": "That's the difference."
+    },
+    {
+      "start": 176.8,
+      "end": 181.22,
+      "text": "Show up consistently, stay out of the way, and debrief every single call."
+    },
+    {
+      "start": 182.14,
+      "end": 185.14,
+      "text": "I want to talk about how many right-alongs you need to do."
+    },
+    {
+      "start": 185.96,
+      "end": 187.22,
+      "text": "The answer is one."
+    },
+    {
+      "start": 187.96,
+      "end": 194.46,
+      "text": "I think a lot of times, service managers get jammed up because they feel like they need to ride along an entire day with a technician."
+    },
+    {
+      "start": 195.22,
+      "end": 198.16,
+      "text": "And realistically, you can do one at a time."
+    },
+    {
+      "start": 198.84,
+      "end": 200.22,
+      "text": "Here's what you don't want to do."
+    },
+    {
+      "start": 200.46,
+      "end": 202.56,
+      "text": "You don't want to meet them at the customer's home."
+    },
+    {
+      "start": 203.02,
+      "end": 206.28,
+      "text": "You want to be in the truck while they're going to the job."
+    },
+    {
+      "start": 206.8,
+      "end": 210.98,
+      "text": "So somehow, whether that's you meet in a parking lot and you jump in with them, or they come to the shop,"
+    },
+    {
+      "start": 211.1,
+      "end": 213.0,
+      "text": "but you can do one job at a time."
+    },
+    {
+      "start": 213.14,
+      "end": 213.68,
+      "text": "It's okay."
+    },
+    {
+      "start": 214.16,
+      "end": 215.24,
+      "text": "Here's the exact framework."
+    },
+    {
+      "start": 215.4,
+      "end": 216.38,
+      "text": "Four parts."
+    },
+    {
+      "start": 216.76,
+      "end": 217.5,
+      "text": "Every ride-along."
+    },
+    {
+      "start": 217.5,
+      "end": 218.0,
+      "text": "Every ride-along."
+    },
+    {
+      "start": 218.0,
+      "end": 218.46,
+      "text": "Every time."
+    },
+    {
+      "start": 219.06,
+      "end": 219.74,
+      "text": "Part one."
+    },
+    {
+      "start": 220.26,
+      "end": 222.66,
+      "text": "Set the context before the job."
+    },
+    {
+      "start": 223.4,
+      "end": 228.06,
+      "text": "Before you go anywhere, tell the tech why you're there and what your role is going to be."
+    },
+    {
+      "start": 228.14,
+      "end": 230.12,
+      "text": "And also, how to introduce you to the customer."
+    },
+    {
+      "start": 230.36,
+      "end": 234.0,
+      "text": "So when they introduce you to the customer, they just need to introduce you as the helper."
+    },
+    {
+      "start": 234.22,
+      "end": 236.5,
+      "text": "You're there to help them today, and that's fine."
+    },
+    {
+      "start": 236.62,
+      "end": 240.4,
+      "text": "But you need to make sure to tell them, too, listen, I'm not here to evaluate you."
+    },
+    {
+      "start": 240.52,
+      "end": 242.32,
+      "text": "I am here to help you get better."
+    },
+    {
+      "start": 242.64,
+      "end": 244.48,
+      "text": "I'm going to let you run the call your way."
+    },
+    {
+      "start": 244.48,
+      "end": 247.18,
+      "text": "And after the job, we're going to sit in the truck."
+    },
+    {
+      "start": 247.5,
+      "end": 249.28,
+      "text": "For five minutes, we're going to talk about what happened."
+    },
+    {
+      "start": 249.6,
+      "end": 252.7,
+      "text": "That one conversation changes everything."
+    },
+    {
+      "start": 253.12,
+      "end": 258.74,
+      "text": "It removes the anxiety, establishes you as the coach, and sets the expectation for the debrief."
+    },
+    {
+      "start": 259.54,
+      "end": 262.46,
+      "text": "The second part is observe without interfering."
+    },
+    {
+      "start": 263.44,
+      "end": 267.22,
+      "text": "This is the hardest part for managers who know the technical work inside and out."
+    },
+    {
+      "start": 267.96,
+      "end": 270.38,
+      "text": "You're going to see things you'd do differently."
+    },
+    {
+      "start": 270.9,
+      "end": 272.24,
+      "text": "You're going to want to jump in."
+    },
+    {
+      "start": 272.84,
+      "end": 273.4,
+      "text": "Don't."
+    },
+    {
+      "start": 273.4,
+      "end": 273.64,
+      "text": "Don't."
+    },
+    {
+      "start": 273.64,
+      "end": 274.16,
+      "text": "Don't."
+    },
+    {
+      "start": 274.16,
+      "end": 276.9,
+      "text": "Unless there's a real customer service emergency,"
+    },
+    {
+      "start": 277.5,
+      "end": 280.72,
+      "text": "or a chance of somebody getting hurt, let the call play out."
+    },
+    {
+      "start": 281.4,
+      "end": 282.86,
+      "text": "Your job is to observe."
+    },
+    {
+      "start": 283.28,
+      "end": 284.5,
+      "text": "What's the tech doing well?"
+    },
+    {
+      "start": 284.72,
+      "end": 286.92,
+      "text": "What's the one thing that needs coaching?"
+    },
+    {
+      "start": 287.34,
+      "end": 288.86,
+      "text": "And how is the customer responding?"
+    },
+    {
+      "start": 289.7,
+      "end": 290.66,
+      "text": "Take mental notes."
+    },
+    {
+      "start": 291.34,
+      "end": 292.18,
+      "text": "Stay out of the way."
+    },
+    {
+      "start": 292.78,
+      "end": 294.84,
+      "text": "And the third part is debrief after the job."
+    },
+    {
+      "start": 295.3,
+      "end": 298.16,
+      "text": "Not at the end of the day, not during your next one-to-one."
+    },
+    {
+      "start": 298.5,
+      "end": 299.4,
+      "text": "After the job."
+    },
+    {
+      "start": 299.48,
+      "end": 302.18,
+      "text": "If you do four jobs, after every job, do a debrief."
+    },
+    {
+      "start": 302.18,
+      "end": 304.38,
+      "text": "It should take five minutes in the truck."
+    },
+    {
+      "start": 305.18,
+      "end": 306.0,
+      "text": "And here's the deal."
+    },
+    {
+      "start": 306.3,
+      "end": 307.24,
+      "text": "You want to ask them."
+    },
+    {
+      "start": 307.24,
+      "end": 309.74,
+      "text": "How they thought it went first, always."
+    },
+    {
+      "start": 310.36,
+      "end": 314.14,
+      "text": "Then share one observation, not a list to everything you noticed."
+    },
+    {
+      "start": 314.44,
+      "end": 319.78,
+      "text": "One thing, the most important thing, make it specific and behavioral."
+    },
+    {
+      "start": 320.2,
+      "end": 323.8,
+      "text": "When you go to present the options, I noticed you only gave one choice."
+    },
+    {
+      "start": 324.12,
+      "end": 325.74,
+      "text": "Walk me through what you were thinking there."
+    },
+    {
+      "start": 326.26,
+      "end": 330.98,
+      "text": "That's a coaching conversation and doing it immediately after the call while it's"
+    },
+    {
+      "start": 330.98,
+      "end": 333.34,
+      "text": "still fresh is what makes it stick."
+    },
+    {
+      "start": 333.48,
+      "end": 334.18,
+      "text": "Part four."
+    },
+    {
+      "start": 334.66,
+      "end": 336.98,
+      "text": "Now you connect it to the momentum meeting commitment."
+    },
+    {
+      "start": 337.24,
+      "end": 342.58,
+      "text": "If your team made a commitment in their last one-to-one, the ride-along is where you look for it."
+    },
+    {
+      "start": 343.16,
+      "end": 345.9,
+      "text": "Did they do what they actually said they were going to work on?"
+    },
+    {
+      "start": 345.9,
+      "end": 347.9,
+      "text": "If yes, call it out specifically."
+    },
+    {
+      "start": 349.0,
+      "end": 349.9,
+      "text": "That recognition matters."
+    },
+    {
+      "start": 351.08,
+      "end": 357.5,
+      "text": "If no, now you have a real specific coaching moment tied to something they already agreed to."
+    },
+    {
+      "start": 358.0,
+      "end": 358.94,
+      "text": "That's accountability."
+    },
+    {
+      "start": 359.36,
+      "end": 363.64,
+      "text": "That doesn't feel personal because it's connected to their own words."
+    },
+    {
+      "start": 364.76,
+      "end": 367.2,
+      "text": "Use the ride-along guide from your resource."
+    },
+    {
+      "start": 367.4,
+      "end": 371.22,
+      "text": "There's one built for new hires and there's one for experienced techs."
+    },
+    {
+      "start": 371.42,
+      "end": 374.12,
+      "text": "They're designed to help you know what to look for on each call."
+    },
+    {
+      "start": 374.4,
+      "end": 375.46,
+      "text": "So let's bring all this home."
+    },
+    {
+      "start": 375.96,
+      "end": 378.62,
+      "text": "The three biggest ride-along mistakes are not doing them at all,"
+    },
+    {
+      "start": 378.96,
+      "end": 383.62,
+      "text": "taking over instead of observing, and only going when there's already a problem."
+    },
+    {
+      "start": 384.84,
+      "end": 385.82,
+      "text": "Fix all three."
+    },
+    {
+      "start": 386.64,
+      "end": 387.9,
+      "text": "Schedule them proactively."
+    },
+    {
+      "start": 388.6,
+      "end": 394.52,
+      "text": "Stay in the observation role and debrief after every single job with one specific"
+    },
+    {
+      "start": 394.52,
+      "end": 397.16,
+      "text": "coaching point tied back to the commitment."
+    },
+    {
+      "start": 397.16,
+      "end": 398.8,
+      "text": "Commitment from your last meeting with them."
+    },
+    {
+      "start": 399.34,
+      "end": 403.62,
+      "text": "Your action step for this module is to put a ride-along on the calendar for this week."
+    },
+    {
+      "start": 404.42,
+      "end": 404.9,
+      "text": "Proactively."
+    },
+    {
+      "start": 405.6,
+      "end": 406.92,
+      "text": "Not because something is wrong."
+    },
+    {
+      "start": 407.3,
+      "end": 408.36,
+      "text": "Use the ride-along guide."
+    },
+    {
+      "start": 408.88,
+      "end": 410.18,
+      "text": "Set the context up front."
+    },
+    {
+      "start": 410.66,
+      "end": 411.9,
+      "text": "Observe without interfering."
+    },
+    {
+      "start": 412.4,
+      "end": 414.14,
+      "text": "And debrief after each job."
+    },
+    {
+      "start": 414.94,
+      "end": 418.1,
+      "text": "In the next module, we're going to take the coaching skills from the one-to-ones"
+    },
+    {
+      "start": 418.1,
+      "end": 420.24,
+      "text": "and the ride-alongs and go deeper."
+    },
+    {
+      "start": 420.82,
+      "end": 426.12,
+      "text": "Specifically, how to deliver feedback in a way that actually sticks and changes behavior"
+    },
+    {
+      "start": 426.12,
+      "end": 426.44,
+      "text": "instead of just creating a new one."
+    },
+    {
+      "start": 426.44,
+      "end": 426.48,
+      "text": "So let's get started."
+    },
+    {
+      "start": 426.48,
+      "end": 426.52,
+      "text": "Let's get started."
+    },
+    {
+      "start": 426.52,
+      "end": 426.68,
+      "text": "Let's get started."
+    },
+    {
+      "start": 426.68,
+      "end": 426.74,
+      "text": "Let's get started."
+    },
+    {
+      "start": 426.74,
+      "end": 426.76,
+      "text": "Let's get started."
+    },
+    {
+      "start": 426.76,
+      "end": 427.14,
+      "text": "Let's get started."
+    },
+    {
+      "start": 427.16,
+      "end": 430.98,
+      "text": "We're creating a moment of awkwardness that everyone forgets about by Thursday."
+    },
+    {
+      "start": 431.54,
+      "end": 434.18,
+      "text": "So keep crushing it, and I'll see you on the next module."
+    }
+  ],
+  "transcript_text": "Welcome back. Listen, in the previous module, we built the Momentum meeting, your weekly structured conversation with every tech. That's where the relationship gets built, the numbers get reviewed, and the commitments get made. Now, I want to talk to you about those commitments actually getting tested on the job, in real time, with a real customer. That's where the ride-alongs come in. And before we get into how to do them right, I want to address the most common ride-along mistakes first. Because it's the simplest one, and it's the one that affects the most managers. They don't do them at all. Not because they don't care, but because the day gets busy, the board gets full, and ride-along feels like a luxury instead of a necessity. So they keep getting pushed to next week. And then next week turns into next month. And suddenly, you've gone two months without a ride-along with a single tech. If this sounds familiar, I want you to hear this clearly. The ride-along is not optional. It's one of your primary coaching tools. And everything we've built in this course, the commitments to the momentum meeting, the behavior coaching from the feedback framework, it all depends on you actually seeing your tech's work. You can't coach what you can't see. Let me show you the difference between a ride-along done wrong and one done right. Because beyond not doing them at all, there are two other mistakes that show up consistently. The first one is the right-along. The right-along is the right-along. The right-along is the right-along. The right-along is the right-along. The right-along is the right-along. The right-along is the right-along. The first one is taking over. The manager hops in the truck, gets to the job, and within five minutes, he's the one talking to the customer. He's explaining the repair. He's presenting the options. He's doing everything the tech should be doing. He tells himself he's modeling good behavior. What he's actually doing is taking the rep away from his tech and confirming that when the manager is around, the tech does not need to perform. The manager will handle it. And the second mistake is overdoing. Only doing right-alongs when there's a problem. When a tech's numbers drop, the manager finally schedules a right-along. The tech knows exactly why they're there. The whole thing feels like surveillance, and the wall goes up, and coaching opportunity shrinks. Now, a manager who does right-alongs proactively, not because something went wrong, but because development is part of the weekly routine, she gets in the truck. She sets the context up front so the tech isn't anxious. She lets the tech run every call without interference, and then debriefs for five minutes after every job. The tech knows what to expect. There's no wall. And because they're doing right-alongs regularly, the coaching feedback from the debrief actually lands. That's the difference. Show up consistently, stay out of the way, and debrief every single call. I want to talk about how many right-alongs you need to do. The answer is one. I think a lot of times, service managers get jammed up because they feel like they need to ride along an entire day with a technician. And realistically, you can do one at a time. Here's what you don't want to do. You don't want to meet them at the customer's home. You want to be in the truck while they're going to the job. So somehow, whether that's you meet in a parking lot and you jump in with them, or they come to the shop, but you can do one job at a time. It's okay. Here's the exact framework. Four parts. Every ride-along. Every ride-along. Every time. Part one. Set the context before the job. Before you go anywhere, tell the tech why you're there and what your role is going to be. And also, how to introduce you to the customer. So when they introduce you to the customer, they just need to introduce you as the helper. You're there to help them today, and that's fine. But you need to make sure to tell them, too, listen, I'm not here to evaluate you. I am here to help you get better. I'm going to let you run the call your way. And after the job, we're going to sit in the truck. For five minutes, we're going to talk about what happened. That one conversation changes everything. It removes the anxiety, establishes you as the coach, and sets the expectation for the debrief. The second part is observe without interfering. This is the hardest part for managers who know the technical work inside and out. You're going to see things you'd do differently. You're going to want to jump in. Don't. Don't. Don't. Unless there's a real customer service emergency, or a chance of somebody getting hurt, let the call play out. Your job is to observe. What's the tech doing well? What's the one thing that needs coaching? And how is the customer responding? Take mental notes. Stay out of the way. And the third part is debrief after the job. Not at the end of the day, not during your next one-to-one. After the job. If you do four jobs, after every job, do a debrief. It should take five minutes in the truck. And here's the deal. You want to ask them. How they thought it went first, always. Then share one observation, not a list to everything you noticed. One thing, the most important thing, make it specific and behavioral. When you go to present the options, I noticed you only gave one choice. Walk me through what you were thinking there. That's a coaching conversation and doing it immediately after the call while it's still fresh is what makes it stick. Part four. Now you connect it to the momentum meeting commitment. If your team made a commitment in their last one-to-one, the ride-along is where you look for it. Did they do what they actually said they were going to work on? If yes, call it out specifically. That recognition matters. If no, now you have a real specific coaching moment tied to something they already agreed to. That's accountability. That doesn't feel personal because it's connected to their own words. Use the ride-along guide from your resource. There's one built for new hires and there's one for experienced techs. They're designed to help you know what to look for on each call. So let's bring all this home. The three biggest ride-along mistakes are not doing them at all, taking over instead of observing, and only going when there's already a problem. Fix all three. Schedule them proactively. Stay in the observation role and debrief after every single job with one specific coaching point tied back to the commitment. Commitment from your last meeting with them. Your action step for this module is to put a ride-along on the calendar for this week. Proactively. Not because something is wrong. Use the ride-along guide. Set the context up front. Observe without interfering. And debrief after each job. In the next module, we're going to take the coaching skills from the one-to-ones and the ride-alongs and go deeper. Specifically, how to deliver feedback in a way that actually sticks and changes behavior instead of just creating a new one. So let's get started. Let's get started. Let's get started. Let's get started. Let's get started. Let's get started. We're creating a moment of awkwardness that everyone forgets about by Thursday. So keep crushing it, and I'll see you on the next module.",
+  "summary": "This lesson emphasizes the importance of ride-alongs as a critical coaching tool, highlighting the mistakes of not doing them, taking over, and only doing them when there's a problem. It provides a structured framework for effective ride-alongs, including setting context, observing without interfering, and debriefing with specific coaching points.",
+  "key_points": [
+    "Ride-alongs are essential coaching tools",
+    "Avoid taking over the call",
+    "Proactively schedule ride-alongs",
+    "Debrief after every job",
+    "Connect ride-alongs to momentum meeting commitments"
+  ],
+  "tags": [
+    "ride-along",
+    "coaching",
+    "service management",
+    "technician",
+    "customer interaction",
+    "feedback",
+    "proactive",
+    "debriefing"
+  ]
+}

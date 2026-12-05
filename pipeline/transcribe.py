@@ -73,7 +73,8 @@ def _ensure_cuda_dlls() -> None:
         pass
 
 
-def load_model(model_name: str, device: str, compute_type: str):
+def load_model(model_name: str, device: str, compute_type: str,
+               cpu_threads: int = 0):
     if device == "cuda":
         _ensure_cuda_dlls()
     from faster_whisper import WhisperModel
@@ -81,16 +82,26 @@ def load_model(model_name: str, device: str, compute_type: str):
     if compute_type == "auto":
         compute_type = "float16" if device == "cuda" else "int8"
     print(f"Loading {model_name} on {device} ({compute_type})...", flush=True)
-    return WhisperModel(model_name, device=device, compute_type=compute_type)
+    # cpu_threads=0 lets CTranslate2 pick; cap it on a shared server.
+    return WhisperModel(model_name, device=device, compute_type=compute_type,
+                        cpu_threads=cpu_threads)
 
 
 def transcribe_one(model, row: dict, downloads: Path, course: str,
                    model_name: str) -> dict:
-    segments, info = model.transcribe(
-        str(downloads / row["video_file"]),
-        vad_filter=True,               # drop long silences -> cleaner chunks
-        beam_size=5,
-    )
+    # WHISPER_BATCH=N (>0) decodes N VAD chunks at once: same model, ~3-4x
+    # faster on long recordings when the GPU would otherwise sit half idle.
+    batch = int(os.environ.get("WHISPER_BATCH", "0"))
+    if batch > 0:
+        from faster_whisper import BatchedInferencePipeline
+        segments, info = BatchedInferencePipeline(model=model).transcribe(
+            str(downloads / row["video_file"]), batch_size=batch, beam_size=5)
+    else:
+        segments, info = model.transcribe(
+            str(downloads / row["video_file"]),
+            vad_filter=True,           # drop long silences -> cleaner chunks
+            beam_size=5,
+        )
     seg_list, parts = [], []
     for seg in segments:                # generator -> transcription runs here
         text = seg.text.strip()
@@ -119,6 +130,9 @@ def main() -> int:
     ap.add_argument("--source", default=str(common.DEFAULT_SOURCE),
                     help="path to the download project (read-only)")
     ap.add_argument("--course", default="ai-seo-mastery-pro")
+    ap.add_argument("--downloads",
+                    help="video folder (default: <source>/downloads); for "
+                         "videos kept outside OneDrive")
     ap.add_argument("--model", default="large-v3")
     ap.add_argument("--device", default="cuda", choices=["cuda", "cpu"])
     ap.add_argument("--compute-type", default="auto")
@@ -128,7 +142,7 @@ def main() -> int:
     args = ap.parse_args()
 
     source = Path(args.source).resolve()
-    downloads = source / "downloads"
+    downloads = Path(args.downloads) if args.downloads else source / "downloads"
     out_dir = common.data_dir(args.course) / "transcripts"
 
     manifest = common.load_manifest(source)
